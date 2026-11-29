@@ -1,11 +1,21 @@
 {
- "gen_at": "2026-11-29T02:55:24Z",
+ "gen_at": "2026-11-29T18:28:25Z",
  "factories": {
   "MindBlownDaily": [
    {
+    "id": "XeADvpM7lTw",
+    "title": "Earthquake At Home #shorts",
+    "views": 999,
+    "likes": 7,
+    "comments": 0,
+    "published": "2026-11-29",
+    "link": "https://www.youtube.com/watch?v=XeADvpM7lTw",
+    "platform": "youtube"
+   },
+   {
     "id": "r3F7rsEitiE",
     "title": "Your Car Is Sinking #shorts",
-    "views": 956,
+    "views": 969,
     "likes": 11,
     "comments": 0,
     "published": "2026-11-28",
@@ -15,7 +25,7 @@
    {
     "id": "KmgsBe-19fE",
     "title": "Falling Without A Parachute #shorts",
-    "views": 164,
+    "views": 184,
     "likes": 1,
     "comments": 0,
     "published": "2026-11-27",
@@ -185,7 +195,7 @@
    {
     "id": "pO5cY8Xg62E",
     "title": "Stuck In Quicksand #shorts",
-    "views": 1318,
+    "views": 1319,
     "likes": 24,
     "comments": 0,
     "published": "2026-11-07",
@@ -493,19 +503,19 @@
     "platform": "youtube"
    },
    {
-    "id": "lTrjfxLI7DA",
-    "title": "What daily laughter does #shorts",
-    "views": 383,
-    "likes": 4,
+    "id": "7713539350348303638",
+    "title": "Earthquake at home: run for the doorway or get under the table? The doorway is an old myth. #earthquake #survival #safety #science #mindblown Not medical advice. Music: \"Cut and Run\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
+    "views": 735,
+    "likes": 20,
     "comments": 0,
-    "published": "2026-10-03",
-    "link": "https://www.youtube.com/watch?v=lTrjfxLI7DA",
-    "platform": "youtube"
+    "published": "2026-11-29",
+    "link": "https://www.tiktok.com/@min.dblowndaily/video/7713539350348303638",
+    "platform": "tiktok"
    },
    {
     "id": "7711244220928986390",
     "title": "A tornado is coming and you're on the highway. The overpass looks safe. It's a trap. #tornado #survival #weather #science #mindblown Not medical advice. Music: \"Echoes of Time\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
-    "views": 242,
+    "views": 258,
     "likes": 17,
     "comments": 0,
     "published": "2026-11-23",
@@ -693,19 +703,19 @@
     "platform": "tiktok"
    },
    {
-    "id": "7701285649713810720",
-    "title": "A rapid visual tour of the body’s response to nonstop puzzle solving. #BrainPower #PuzzleMarathon #ScienceShorts Not medical advice. Music: \"Cut and Run\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
-    "views": 217,
-    "likes": 15,
+    "id": "17969259585078569",
+    "title": "Earthquake at home: run for the doorway or get under the tab",
+    "views": 1042,
+    "likes": 9,
     "comments": 0,
-    "published": "2026-10-27",
-    "link": "https://www.tiktok.com/@min.dblowndaily/video/7701285649713810720",
-    "platform": "tiktok"
+    "published": "2026-11-29",
+    "link": "https://www.instagram.com/reel/DgUkNq3BLxk/",
+    "platform": "instagram"
    },
    {
     "id": "18471454750139105",
     "title": "Your car is sinking. Open the window or wait for it to fill?",
-    "views": 1799,
+    "views": 1802,
     "likes": 13,
     "comments": 0,
     "published": "2026-11-28",
@@ -725,7 +735,7 @@
    {
     "id": "17927506137263272",
     "title": "Pull nine G in a fighter jet and your sight shuts down in st",
-    "views": 2178,
+    "views": 2180,
     "likes": 31,
     "comments": 0,
     "published": "2026-11-26",
@@ -735,7 +745,7 @@
    {
     "id": "18134716348687695",
     "title": "A tornado is coming and you're on the highway. The overpass ",
-    "views": 1283,
+    "views": 1285,
     "likes": 8,
     "comments": 0,
     "published": "2026-11-22",
@@ -745,7 +755,7 @@
    {
     "id": "18113499329239387",
     "title": "Hold your breath with me for ten seconds. That burn is not w",
-    "views": 2297,
+    "views": 2298,
     "likes": 20,
     "comments": 0,
     "published": "2026-11-21",
@@ -765,7 +775,7 @@
    {
     "id": "18133684444882883",
     "title": "You're freezing and someone hands you a drink. Does it warm ",
-    "views": 1478,
+    "views": 1479,
     "likes": 11,
     "comments": 0,
     "published": "2026-11-19",
@@ -775,7 +785,7 @@
    {
     "id": "17990723196084884",
     "title": "A rip current is dragging you out to sea. Your first move de",
-    "views": 1938,
+    "views": 1940,
     "likes": 9,
     "comments": 0,
     "published": "2026-11-18",
@@ -1759,9 +1769,19 @@
   ],
   "BrainHeist": [
    {
+    "id": "vxcGweUL8js",
+    "title": "Pick A Color, Not A Coin #shorts",
+    "views": 8,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-11-29",
+    "link": "https://www.youtube.com/watch?v=vxcGweUL8js",
+    "platform": "youtube"
+   },
+   {
     "id": "V9u6f8xMOiE",
     "title": "The Tournament Shortcut #shorts",
-    "views": 40,
+    "views": 44,
     "likes": 0,
     "comments": 0,
     "published": "2026-11-28",
@@ -1771,7 +1791,7 @@
    {
     "id": "NVNPk0DBFLg",
     "title": "The Horse Race With No Stopwatch #shorts",
-    "views": 92,
+    "views": 95,
     "likes": 0,
     "comments": 0,
     "published": "2026-11-27",
@@ -2249,14 +2269,14 @@
     "platform": "youtube"
    },
    {
-    "id": "ankcxo_3C1I",
-    "title": "The Secret of Sober Living #shorts",
-    "views": 306,
-    "likes": 3,
+    "id": "7713539923978013974",
+    "title": "You're the boss pirate. Split 100 gold or swim in an icy fjord. Keep all 100 and you're overboard. How much can you keep? #riddle #brainteaser #puzzle #logicpuzzle #brainheist  Music: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "views": 638,
+    "likes": 5,
     "comments": 0,
-    "published": "2026-07-12",
-    "link": "https://www.youtube.com/watch?v=ankcxo_3C1I",
-    "platform": "youtube"
+    "published": "2026-11-29",
+    "link": "https://www.tiktok.com/@disciplinedaily667/video/7713539923978013974",
+    "platform": "tiktok"
    },
    {
     "id": "7712435964467055894",
@@ -4215,7 +4235,7 @@
    {
     "id": "L2ZZcaYNAMo",
     "title": "Hidden Ice Caves of Mutnovsky #shorts",
-    "views": 213,
+    "views": 215,
     "likes": 1,
     "comments": 0,
     "published": "2026-09-07",
@@ -4305,7 +4325,7 @@
    {
     "id": "iH1lOu-UgPU",
     "title": "The 7‑Color Hot Springs of Iceland’s Landmannalaugar #shorts",
-    "views": 210,
+    "views": 211,
     "likes": 2,
     "comments": 0,
     "published": "2026-09-04",
@@ -6079,11 +6099,21 @@
   ],
   "Curio": [
    {
+    "id": "A0IQAfisnnQ",
+    "title": "Bingham Canyon Mine from space · ORBIT #021",
+    "views": 1143,
+    "likes": 7,
+    "comments": 0,
+    "published": "2026-11-29",
+    "link": "https://www.youtube.com/watch?v=A0IQAfisnnQ",
+    "platform": "youtube"
+   },
+   {
     "id": "Mn8dJxKOBsI",
     "title": "Meteor Crater from space · ORBIT #020",
-    "views": 1789,
-    "likes": 35,
-    "comments": 0,
+    "views": 3554,
+    "likes": 40,
+    "comments": 1,
     "published": "2026-11-28",
     "link": "https://www.youtube.com/watch?v=Mn8dJxKOBsI",
     "platform": "youtube"
@@ -6091,7 +6121,7 @@
    {
     "id": "f-vJbBspQeg",
     "title": "Giza Pyramids from space · ORBIT #019",
-    "views": 101,
+    "views": 152,
     "likes": 1,
     "comments": 0,
     "published": "2026-11-27",
@@ -6101,7 +6131,7 @@
    {
     "id": "ZUWhF_Wab-E",
     "title": "Kawah Ijen from space · ORBIT #018",
-    "views": 1090,
+    "views": 1091,
     "likes": 21,
     "comments": 0,
     "published": "2026-11-26",
@@ -6121,7 +6151,7 @@
    {
     "id": "h06XaDQyBSA",
     "title": "Great Salt Lake from space · ORBIT #016",
-    "views": 1454,
+    "views": 1483,
     "likes": 23,
     "comments": 0,
     "published": "2026-11-24",
@@ -6141,7 +6171,7 @@
    {
     "id": "cI_gd3U1pis",
     "title": "Mir Mine from space · ORBIT #014",
-    "views": 1527,
+    "views": 1532,
     "likes": 17,
     "comments": 0,
     "published": "2026-11-22",
@@ -6201,7 +6231,7 @@
    {
     "id": "ZL5z5ujPlK0",
     "title": "Dallol from space · ORBIT #008",
-    "views": 1080,
+    "views": 1079,
     "likes": 26,
     "comments": 0,
     "published": "2026-11-11",
@@ -6271,7 +6301,7 @@
    {
     "id": "LnBkDYg2GLY",
     "title": "Great Blue Hole from space · ORBIT #001",
-    "views": 2394,
+    "views": 2395,
     "likes": 47,
     "comments": 1,
     "published": "2026-11-02",
@@ -6279,9 +6309,19 @@
     "platform": "youtube"
    },
    {
+    "id": "18355704670287356",
+    "title": "This mine is the largest human-made excavation, four kilomet",
+    "views": 265,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-11-29",
+    "link": "https://www.instagram.com/reel/DgUdiy_xHHL/",
+    "platform": "instagram"
+   },
+   {
     "id": "18583824145074372",
     "title": "A rock from space punched this hole, and one family owns it.",
-    "views": 229,
+    "views": 238,
     "likes": 0,
     "comments": 0,
     "published": "2026-11-28",
@@ -6863,7 +6903,7 @@
    {
     "id": "YKS5mAgYm0I",
     "title": "What If Chaos Is Creative Force? #Shorts",
-    "views": 363,
+    "views": 366,
     "likes": 1,
     "comments": 0,
     "published": "2026-07-08",
