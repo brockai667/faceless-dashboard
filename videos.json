@@ -1,11 +1,21 @@
 {
- "gen_at": "2026-12-01T06:16:55Z",
+ "gen_at": "2026-12-01T10:31:31Z",
  "factories": {
   "MindBlownDaily": [
    {
+    "id": "HmCa1bz9QSo",
+    "title": "Alone In A Life Raft #shorts",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-12-01",
+    "link": "https://www.youtube.com/watch?v=HmCa1bz9QSo",
+    "platform": "youtube"
+   },
+   {
     "id": "2mu6kZJVthM",
     "title": "The Hole In Your Vision #shorts",
-    "views": 694,
+    "views": 768,
     "likes": 2,
     "comments": 0,
     "published": "2026-11-30",
@@ -15,7 +25,7 @@
    {
     "id": "XeADvpM7lTw",
     "title": "Earthquake At Home #shorts",
-    "views": 1035,
+    "views": 1037,
     "likes": 7,
     "comments": 0,
     "published": "2026-11-29",
@@ -25,7 +35,7 @@
    {
     "id": "r3F7rsEitiE",
     "title": "Your Car Is Sinking #shorts",
-    "views": 1018,
+    "views": 1019,
     "likes": 11,
     "comments": 0,
     "published": "2026-11-28",
@@ -55,7 +65,7 @@
    {
     "id": "48aKDSJDu08",
     "title": "Tornado On The Highway #shorts",
-    "views": 1402,
+    "views": 1403,
     "likes": 14,
     "comments": 1,
     "published": "2026-11-22",
@@ -415,7 +425,7 @@
    {
     "id": "E89mbJflRlA",
     "title": "High Altitude Whistle #shorts",
-    "views": 1388,
+    "views": 1390,
     "likes": 20,
     "comments": 0,
     "published": "2026-10-15",
@@ -493,19 +503,9 @@
     "platform": "youtube"
    },
    {
-    "id": "qGEHPrtWxVY",
-    "title": "What crossing polar ice does #shorts",
-    "views": 112,
-    "likes": 2,
-    "comments": 0,
-    "published": "2026-10-05",
-    "link": "https://www.youtube.com/watch?v=qGEHPrtWxVY",
-    "platform": "youtube"
-   },
-   {
     "id": "7713539350348303638",
     "title": "Earthquake at home: run for the doorway or get under the table? The doorway is an old myth. #earthquake #survival #safety #science #mindblown Not medical advice. Music: \"Cut and Run\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
-    "views": 740,
+    "views": 741,
     "likes": 20,
     "comments": 0,
     "published": "2026-11-29",
@@ -703,9 +703,19 @@
     "platform": "tiktok"
    },
    {
+    "id": "18128461081937173",
+    "title": "Your boat is gone and you're alone in a life raft. One sailo",
+    "views": 5,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-12-01",
+    "link": "https://www.instagram.com/reel/DgZtwf2BtQ0/",
+    "platform": "instagram"
+   },
+   {
     "id": "17879173554636736",
     "title": "Close your left eye and stare at the cross. The red dot disa",
-    "views": 287,
+    "views": 299,
     "likes": 1,
     "comments": 0,
     "published": "2026-11-30",
@@ -2191,7 +2201,7 @@
    {
     "id": "uOItuRJk3m4",
     "title": "Burning Island - $5,000,000 Survival Riddle #shorts",
-    "views": 703,
+    "views": 704,
     "likes": 8,
     "comments": 0,
     "published": "2026-08-31",
@@ -6109,9 +6119,19 @@
   ],
   "Curio": [
    {
+    "id": "aRazz5XcbFE",
+    "title": "Lake Retba from space · ORBIT #023",
+    "views": 110,
+    "likes": 1,
+    "comments": 0,
+    "published": "2026-12-01",
+    "link": "https://www.youtube.com/watch?v=aRazz5XcbFE",
+    "platform": "youtube"
+   },
+   {
     "id": "TK32iGUuZgI",
     "title": "Uluru from space · ORBIT #022",
-    "views": 1248,
+    "views": 1258,
     "likes": 15,
     "comments": 0,
     "published": "2026-11-30",
@@ -6121,7 +6141,7 @@
    {
     "id": "A0IQAfisnnQ",
     "title": "Bingham Canyon Mine from space · ORBIT #021",
-    "views": 1227,
+    "views": 1246,
     "likes": 7,
     "comments": 0,
     "published": "2026-11-29",
@@ -6131,7 +6151,7 @@
    {
     "id": "Mn8dJxKOBsI",
     "title": "Meteor Crater from space · ORBIT #020",
-    "views": 4161,
+    "views": 4179,
     "likes": 43,
     "comments": 1,
     "published": "2026-11-28",
@@ -6327,6 +6347,16 @@
     "published": "2026-11-02",
     "link": "https://www.youtube.com/watch?v=LnBkDYg2GLY",
     "platform": "youtube"
+   },
+   {
+    "id": "17940902469196337",
+    "title": "This lake holds up to forty percent salt, making its water e",
+    "views": 416,
+    "likes": 4,
+    "comments": 0,
+    "published": "2026-12-01",
+    "link": "https://www.instagram.com/reel/DgZnTExuuo3/",
+    "platform": "instagram"
    },
    {
     "id": "18119572022141216",
