@@ -1,11 +1,11 @@
 {
- "gen_at": "2026-12-01T10:31:31Z",
+ "gen_at": "2026-12-02T07:31:02Z",
  "factories": {
   "MindBlownDaily": [
    {
     "id": "HmCa1bz9QSo",
     "title": "Alone In A Life Raft #shorts",
-    "views": 0,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-01",
@@ -15,8 +15,8 @@
    {
     "id": "2mu6kZJVthM",
     "title": "The Hole In Your Vision #shorts",
-    "views": 768,
-    "likes": 2,
+    "views": 942,
+    "likes": 3,
     "comments": 0,
     "published": "2026-11-30",
     "link": "https://www.youtube.com/watch?v=2mu6kZJVthM",
@@ -25,7 +25,7 @@
    {
     "id": "XeADvpM7lTw",
     "title": "Earthquake At Home #shorts",
-    "views": 1037,
+    "views": 1045,
     "likes": 7,
     "comments": 0,
     "published": "2026-11-29",
@@ -35,7 +35,7 @@
    {
     "id": "r3F7rsEitiE",
     "title": "Your Car Is Sinking #shorts",
-    "views": 1019,
+    "views": 1022,
     "likes": 11,
     "comments": 0,
     "published": "2026-11-28",
@@ -705,8 +705,8 @@
    {
     "id": "18128461081937173",
     "title": "Your boat is gone and you're alone in a life raft. One sailo",
-    "views": 5,
-    "likes": 0,
+    "views": 177,
+    "likes": 2,
     "comments": 0,
     "published": "2026-12-01",
     "link": "https://www.instagram.com/reel/DgZtwf2BtQ0/",
@@ -715,7 +715,7 @@
    {
     "id": "17879173554636736",
     "title": "Close your left eye and stare at the cross. The red dot disa",
-    "views": 299,
+    "views": 304,
     "likes": 1,
     "comments": 0,
     "published": "2026-11-30",
@@ -745,7 +745,7 @@
    {
     "id": "18108502694338617",
     "title": "Fall from a plane with no parachute and you stop speeding up",
-    "views": 2015,
+    "views": 2016,
     "likes": 19,
     "comments": 0,
     "published": "2026-11-27",
@@ -795,7 +795,7 @@
    {
     "id": "18133684444882883",
     "title": "You're freezing and someone hands you a drink. Does it warm ",
-    "views": 1485,
+    "views": 1486,
     "likes": 11,
     "comments": 0,
     "published": "2026-11-19",
@@ -915,7 +915,7 @@
    {
     "id": "18161358115456211",
     "title": "You won't sink like in the movies, but you won't pull free e",
-    "views": 2372,
+    "views": 2373,
     "likes": 7,
     "comments": 0,
     "published": "2026-11-07",
@@ -975,7 +975,7 @@
    {
     "id": "18096209804482737",
     "title": "No food, no water, no bathroom for months: how a bear's body",
-    "views": 2329,
+    "views": 2330,
     "likes": 39,
     "comments": 0,
     "published": "2026-11-01",
@@ -1297,7 +1297,7 @@
    {
     "id": "hZnj3X9d4kY",
     "title": "Suddenly Rich S2 · Part 2: Two A.M. #shorts",
-    "views": 19,
+    "views": 21,
     "likes": 2,
     "comments": 0,
     "published": "2026-11-07",
@@ -1377,7 +1377,7 @@
    {
     "id": "hpm4_23cYSM",
     "title": "Suddenly Rich · Part 2: The Suit #shorts",
-    "views": 392,
+    "views": 393,
     "likes": 17,
     "comments": 1,
     "published": "2026-10-24",
@@ -1789,9 +1789,19 @@
   ],
   "BrainHeist": [
    {
+    "id": "vpLzRedLXCg",
+    "title": "The Cake Cut Nobody Hates #shorts",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-12-01",
+    "link": "https://www.youtube.com/watch?v=vpLzRedLXCg",
+    "platform": "youtube"
+   },
+   {
     "id": "9xrSMo71ROI",
     "title": "Five Pirates, 100 Gold Coins #shorts",
-    "views": 25,
+    "views": 29,
     "likes": 0,
     "comments": 0,
     "published": "2026-11-30",
@@ -1841,7 +1851,7 @@
    {
     "id": "Ry-1Tl9sD0Y",
     "title": "The Soda Stand Loophole #shorts",
-    "views": 11,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "published": "2026-11-25",
@@ -1931,7 +1941,7 @@
    {
     "id": "SnU11FD2EjE",
     "title": "The Bookworm's Secret Tunnel #shorts",
-    "views": 989,
+    "views": 990,
     "likes": 15,
     "comments": 0,
     "published": "2026-11-16",
@@ -2091,7 +2101,7 @@
    {
     "id": "5zp9ILUoijI",
     "title": "The Book You Can't Open #shorts",
-    "views": 726,
+    "views": 728,
     "likes": 4,
     "comments": 0,
     "published": "2026-09-24",
@@ -2276,16 +2286,6 @@
     "comments": 0,
     "published": "2026-07-23",
     "link": "https://www.youtube.com/watch?v=ToIWMMUBlFc",
-    "platform": "youtube"
-   },
-   {
-    "id": "RMmzqm81Lr8",
-    "title": "How Small Wins Build Discipline #shorts",
-    "views": 722,
-    "likes": 8,
-    "comments": 0,
-    "published": "2026-07-20",
-    "link": "https://www.youtube.com/watch?v=RMmzqm81Lr8",
     "platform": "youtube"
    },
    {
@@ -3863,7 +3863,7 @@
    {
     "id": "OBh_AK-HiZI",
     "title": "Is Coconut Water a Better Post‑Workout Drink Than Sports Drinks? #shorts",
-    "views": 828,
+    "views": 832,
     "likes": 6,
     "comments": 0,
     "published": "2026-08-27",
@@ -4105,7 +4105,7 @@
    {
     "id": "0iVYUbAu9Qk",
     "title": "Badain Jaran Singing Sand Dunes #shorts",
-    "views": 165,
+    "views": 166,
     "likes": 1,
     "comments": 0,
     "published": "2026-09-12",
@@ -4155,7 +4155,7 @@
    {
     "id": "VmPYM8zhoxs",
     "title": "Red Sands of Saudi Arabia #shorts",
-    "views": 46,
+    "views": 48,
     "likes": 0,
     "comments": 0,
     "published": "2026-09-10",
@@ -6121,7 +6121,7 @@
    {
     "id": "aRazz5XcbFE",
     "title": "Lake Retba from space · ORBIT #023",
-    "views": 110,
+    "views": 458,
     "likes": 1,
     "comments": 0,
     "published": "2026-12-01",
@@ -6131,7 +6131,7 @@
    {
     "id": "TK32iGUuZgI",
     "title": "Uluru from space · ORBIT #022",
-    "views": 1258,
+    "views": 1268,
     "likes": 15,
     "comments": 0,
     "published": "2026-11-30",
@@ -6141,7 +6141,7 @@
    {
     "id": "A0IQAfisnnQ",
     "title": "Bingham Canyon Mine from space · ORBIT #021",
-    "views": 1246,
+    "views": 1266,
     "likes": 7,
     "comments": 0,
     "published": "2026-11-29",
@@ -6161,7 +6161,7 @@
    {
     "id": "f-vJbBspQeg",
     "title": "Giza Pyramids from space · ORBIT #019",
-    "views": 154,
+    "views": 156,
     "likes": 1,
     "comments": 0,
     "published": "2026-11-27",
@@ -6191,7 +6191,7 @@
    {
     "id": "h06XaDQyBSA",
     "title": "Great Salt Lake from space · ORBIT #016",
-    "views": 1486,
+    "views": 1487,
     "likes": 23,
     "comments": 0,
     "published": "2026-11-24",
@@ -6221,7 +6221,7 @@
    {
     "id": "TfFnTz7kTHI",
     "title": "Palm Jumeirah from space · ORBIT #013",
-    "views": 1267,
+    "views": 1271,
     "likes": 4,
     "comments": 0,
     "published": "2026-11-21",
@@ -6231,7 +6231,7 @@
    {
     "id": "s0NQc2OCiA8",
     "title": "Grand Prismatic Spring from space · ORBIT #012",
-    "views": 1186,
+    "views": 1187,
     "likes": 8,
     "comments": 0,
     "published": "2026-11-20",
@@ -6241,7 +6241,7 @@
    {
     "id": "AAXU0UZx2AE",
     "title": "Surtsey from space · ORBIT #011",
-    "views": 1229,
+    "views": 1230,
     "likes": 11,
     "comments": 0,
     "published": "2026-11-19",
@@ -6271,7 +6271,7 @@
    {
     "id": "ZL5z5ujPlK0",
     "title": "Dallol from space · ORBIT #008",
-    "views": 1080,
+    "views": 1082,
     "likes": 26,
     "comments": 0,
     "published": "2026-11-11",
@@ -6281,7 +6281,7 @@
    {
     "id": "HnR1eDxVjZc",
     "title": "Danakil Depression from space · ORBIT #007",
-    "views": 992,
+    "views": 994,
     "likes": 9,
     "comments": 0,
     "published": "2026-11-10",
@@ -6331,7 +6331,7 @@
    {
     "id": "swceKGBOubo",
     "title": "Vredefort Dome from space · ORBIT #002",
-    "views": 1397,
+    "views": 1399,
     "likes": 15,
     "comments": 0,
     "published": "2026-11-05",
@@ -6351,8 +6351,8 @@
    {
     "id": "17940902469196337",
     "title": "This lake holds up to forty percent salt, making its water e",
-    "views": 416,
-    "likes": 4,
+    "views": 1169,
+    "likes": 9,
     "comments": 0,
     "published": "2026-12-01",
     "link": "https://www.instagram.com/reel/DgZnTExuuo3/",
