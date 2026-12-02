@@ -1,5 +1,5 @@
 {
- "gen_at": "2026-12-02T13:21:00Z",
+ "gen_at": "2026-12-02T17:20:05Z",
  "factories": {
   "MindBlownDaily": [
    {
@@ -15,7 +15,7 @@
    {
     "id": "2mu6kZJVthM",
     "title": "The Hole In Your Vision #shorts",
-    "views": 1222,
+    "views": 1228,
     "likes": 3,
     "comments": 0,
     "published": "2026-11-30",
@@ -215,7 +215,7 @@
    {
     "id": "pO5cY8Xg62E",
     "title": "Stuck In Quicksand #shorts",
-    "views": 1319,
+    "views": 1320,
     "likes": 24,
     "comments": 0,
     "published": "2026-11-07",
@@ -805,7 +805,7 @@
    {
     "id": "17990723196084884",
     "title": "A rip current is dragging you out to sea. Your first move de",
-    "views": 1940,
+    "views": 1941,
     "likes": 9,
     "comments": 0,
     "published": "2026-11-18",
@@ -1789,6 +1789,16 @@
   ],
   "BrainHeist": [
    {
+    "id": "zVM2igoMhTE",
+    "title": "The Slowest Camel Wins #shorts",
+    "views": 27,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-12-02",
+    "link": "https://www.youtube.com/watch?v=zVM2igoMhTE",
+    "platform": "youtube"
+   },
+   {
     "id": "vpLzRedLXCg",
     "title": "The Cake Cut Nobody Hates #shorts",
     "views": 0,
@@ -2276,16 +2286,6 @@
     "comments": 0,
     "published": "2026-07-24",
     "link": "https://www.youtube.com/watch?v=izUqDHlsYT8",
-    "platform": "youtube"
-   },
-   {
-    "id": "ToIWMMUBlFc",
-    "title": "Lose 30 Pounds in 3 Months #shorts",
-    "views": 267,
-    "likes": 2,
-    "comments": 0,
-    "published": "2026-07-23",
-    "link": "https://www.youtube.com/watch?v=ToIWMMUBlFc",
     "platform": "youtube"
    },
    {
@@ -6121,7 +6121,7 @@
    {
     "id": "MyfXz4h7VQg",
     "title": "Salar de Uyuni from space · ORBIT #024",
-    "views": 836,
+    "views": 1027,
     "likes": 10,
     "comments": 1,
     "published": "2026-12-02",
@@ -6131,7 +6131,7 @@
    {
     "id": "aRazz5XcbFE",
     "title": "Lake Retba from space · ORBIT #023",
-    "views": 500,
+    "views": 529,
     "likes": 1,
     "comments": 0,
     "published": "2026-12-01",
@@ -6141,7 +6141,7 @@
    {
     "id": "TK32iGUuZgI",
     "title": "Uluru from space · ORBIT #022",
-    "views": 1278,
+    "views": 1280,
     "likes": 15,
     "comments": 0,
     "published": "2026-11-30",
@@ -6161,7 +6161,7 @@
    {
     "id": "Mn8dJxKOBsI",
     "title": "Meteor Crater from space · ORBIT #020",
-    "views": 4198,
+    "views": 4202,
     "likes": 44,
     "comments": 1,
     "published": "2026-11-28",
@@ -6191,7 +6191,7 @@
    {
     "id": "ilC_Xt_xwDg",
     "title": "Manicouagan Reservoir from space · ORBIT #017",
-    "views": 1133,
+    "views": 1134,
     "likes": 16,
     "comments": 0,
     "published": "2026-11-25",
@@ -6291,7 +6291,7 @@
    {
     "id": "HnR1eDxVjZc",
     "title": "Danakil Depression from space · ORBIT #007",
-    "views": 994,
+    "views": 995,
     "likes": 9,
     "comments": 0,
     "published": "2026-11-10",
@@ -6361,7 +6361,7 @@
    {
     "id": "18156216937549278",
     "title": "This salt flat spans one hundred twenty nine kilometers, ref",
-    "views": 292,
+    "views": 295,
     "likes": 2,
     "comments": 0,
     "published": "2026-12-02",
