@@ -1,5 +1,5 @@
 {
- "gen_at": "2026-12-02T07:31:02Z",
+ "gen_at": "2026-12-02T13:21:00Z",
  "factories": {
   "MindBlownDaily": [
    {
@@ -15,7 +15,7 @@
    {
     "id": "2mu6kZJVthM",
     "title": "The Hole In Your Vision #shorts",
-    "views": 942,
+    "views": 1222,
     "likes": 3,
     "comments": 0,
     "published": "2026-11-30",
@@ -45,7 +45,7 @@
    {
     "id": "KmgsBe-19fE",
     "title": "Falling Without A Parachute #shorts",
-    "views": 184,
+    "views": 186,
     "likes": 1,
     "comments": 0,
     "published": "2026-11-27",
@@ -705,7 +705,7 @@
    {
     "id": "18128461081937173",
     "title": "Your boat is gone and you're alone in a life raft. One sailo",
-    "views": 177,
+    "views": 179,
     "likes": 2,
     "comments": 0,
     "published": "2026-12-01",
@@ -795,7 +795,7 @@
    {
     "id": "18133684444882883",
     "title": "You're freezing and someone hands you a drink. Does it warm ",
-    "views": 1486,
+    "views": 1487,
     "likes": 11,
     "comments": 0,
     "published": "2026-11-19",
@@ -5309,7 +5309,7 @@
    {
     "id": "4H7B56G02EE",
     "title": "Shipton's Yeti Footprint #shorts",
-    "views": 34,
+    "views": 35,
     "likes": 0,
     "comments": 0,
     "published": "2026-10-09",
@@ -6119,9 +6119,19 @@
   ],
   "Curio": [
    {
+    "id": "MyfXz4h7VQg",
+    "title": "Salar de Uyuni from space · ORBIT #024",
+    "views": 836,
+    "likes": 10,
+    "comments": 1,
+    "published": "2026-12-02",
+    "link": "https://www.youtube.com/watch?v=MyfXz4h7VQg",
+    "platform": "youtube"
+   },
+   {
     "id": "aRazz5XcbFE",
     "title": "Lake Retba from space · ORBIT #023",
-    "views": 458,
+    "views": 500,
     "likes": 1,
     "comments": 0,
     "published": "2026-12-01",
@@ -6131,7 +6141,7 @@
    {
     "id": "TK32iGUuZgI",
     "title": "Uluru from space · ORBIT #022",
-    "views": 1268,
+    "views": 1278,
     "likes": 15,
     "comments": 0,
     "published": "2026-11-30",
@@ -6141,7 +6151,7 @@
    {
     "id": "A0IQAfisnnQ",
     "title": "Bingham Canyon Mine from space · ORBIT #021",
-    "views": 1266,
+    "views": 1276,
     "likes": 7,
     "comments": 0,
     "published": "2026-11-29",
@@ -6151,8 +6161,8 @@
    {
     "id": "Mn8dJxKOBsI",
     "title": "Meteor Crater from space · ORBIT #020",
-    "views": 4179,
-    "likes": 43,
+    "views": 4198,
+    "likes": 44,
     "comments": 1,
     "published": "2026-11-28",
     "link": "https://www.youtube.com/watch?v=Mn8dJxKOBsI",
@@ -6161,7 +6171,7 @@
    {
     "id": "f-vJbBspQeg",
     "title": "Giza Pyramids from space · ORBIT #019",
-    "views": 156,
+    "views": 158,
     "likes": 1,
     "comments": 0,
     "published": "2026-11-27",
@@ -6171,7 +6181,7 @@
    {
     "id": "ZUWhF_Wab-E",
     "title": "Kawah Ijen from space · ORBIT #018",
-    "views": 1096,
+    "views": 1098,
     "likes": 21,
     "comments": 0,
     "published": "2026-11-26",
@@ -6349,9 +6359,19 @@
     "platform": "youtube"
    },
    {
+    "id": "18156216937549278",
+    "title": "This salt flat spans one hundred twenty nine kilometers, ref",
+    "views": 292,
+    "likes": 2,
+    "comments": 0,
+    "published": "2026-12-02",
+    "link": "https://www.instagram.com/reel/DgcMLEcMesj/",
+    "platform": "instagram"
+   },
+   {
     "id": "17940902469196337",
     "title": "This lake holds up to forty percent salt, making its water e",
-    "views": 1169,
+    "views": 1184,
     "likes": 9,
     "comments": 0,
     "published": "2026-12-01",
