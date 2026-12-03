@@ -1,5 +1,5 @@
 {
- "gen_at": "2026-12-03T12:14:52Z",
+ "gen_at": "2026-12-03T17:37:33Z",
  "factories": {
   "MindBlownDaily": [
    {
@@ -15,7 +15,7 @@
    {
     "id": "2mu6kZJVthM",
     "title": "The Hole In Your Vision #shorts",
-    "views": 1244,
+    "views": 1241,
     "likes": 3,
     "comments": 0,
     "published": "2026-11-30",
@@ -565,7 +565,7 @@
    {
     "id": "7709055191114468630",
     "title": "The cable snaps and you jump at the last second. Here is how much that actually helps. #elevator #survival #physics #science #mindblown Not medical advice. Music: \"Cut and Run\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
-    "views": 754,
+    "views": 755,
     "likes": 11,
     "comments": 1,
     "published": "2026-11-17",
@@ -795,7 +795,7 @@
    {
     "id": "18133684444882883",
     "title": "You're freezing and someone hands you a drink. Does it warm ",
-    "views": 1487,
+    "views": 1488,
     "likes": 11,
     "comments": 0,
     "published": "2026-11-19",
@@ -1789,6 +1789,16 @@
   ],
   "BrainHeist": [
    {
+    "id": "52uLg_nV7s0",
+    "title": "The $1.10 Trap: 90% Get This Wrong for $1,000,000 #shorts",
+    "views": 258,
+    "likes": 6,
+    "comments": 0,
+    "published": "2026-12-03",
+    "link": "https://www.youtube.com/watch?v=52uLg_nV7s0",
+    "platform": "youtube"
+   },
+   {
     "id": "zVM2igoMhTE",
     "title": "The Slowest Camel Wins #shorts",
     "views": 45,
@@ -2279,19 +2289,9 @@
     "platform": "youtube"
    },
    {
-    "id": "izUqDHlsYT8",
-    "title": "The Fitness Habit that Works #shorts",
-    "views": 169,
-    "likes": 3,
-    "comments": 0,
-    "published": "2026-07-24",
-    "link": "https://www.youtube.com/watch?v=izUqDHlsYT8",
-    "platform": "youtube"
-   },
-   {
     "id": "7714758322070686999",
     "title": "Two riders, two camels, and a $2,000,000 chest for whoever's camel reaches the gate LAST. So nobody moves for days... until two whispered words turn the standoff into a full-speed race. Can you guess the two words before the reveal? #riddle #brainteaser #puzzle #logicpuzzle #brainheist  Music: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0",
-    "views": 641,
+    "views": 642,
     "likes": 2,
     "comments": 0,
     "published": "2026-12-02",
@@ -3873,7 +3873,7 @@
    {
     "id": "OBh_AK-HiZI",
     "title": "Is Coconut Water a Better Post‑Workout Drink Than Sports Drinks? #shorts",
-    "views": 832,
+    "views": 833,
     "likes": 6,
     "comments": 0,
     "published": "2026-08-27",
@@ -4677,7 +4677,7 @@
    {
     "id": "Jn0uE0UaWG0",
     "title": "The razor that sold the blades",
-    "views": 12,
+    "views": 15,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-03",
@@ -6141,9 +6141,9 @@
    {
     "id": "JFOUP1iBqe4",
     "title": "Dead Sea from space · ORBIT #025",
-    "views": 436,
-    "likes": 10,
-    "comments": 0,
+    "views": 1066,
+    "likes": 13,
+    "comments": 1,
     "published": "2026-12-03",
     "link": "https://www.youtube.com/watch?v=JFOUP1iBqe4",
     "platform": "youtube"
@@ -6161,7 +6161,7 @@
    {
     "id": "aRazz5XcbFE",
     "title": "Lake Retba from space · ORBIT #023",
-    "views": 541,
+    "views": 543,
     "likes": 1,
     "comments": 0,
     "published": "2026-12-01",
@@ -6171,7 +6171,7 @@
    {
     "id": "TK32iGUuZgI",
     "title": "Uluru from space · ORBIT #022",
-    "views": 1290,
+    "views": 1289,
     "likes": 15,
     "comments": 0,
     "published": "2026-11-30",
@@ -6181,7 +6181,7 @@
    {
     "id": "A0IQAfisnnQ",
     "title": "Bingham Canyon Mine from space · ORBIT #021",
-    "views": 1287,
+    "views": 1288,
     "likes": 7,
     "comments": 0,
     "published": "2026-11-29",
@@ -6191,7 +6191,7 @@
    {
     "id": "Mn8dJxKOBsI",
     "title": "Meteor Crater from space · ORBIT #020",
-    "views": 4239,
+    "views": 4245,
     "likes": 44,
     "comments": 1,
     "published": "2026-11-28",
@@ -6221,7 +6221,7 @@
    {
     "id": "ilC_Xt_xwDg",
     "title": "Manicouagan Reservoir from space · ORBIT #017",
-    "views": 1135,
+    "views": 1136,
     "likes": 16,
     "comments": 0,
     "published": "2026-11-25",
@@ -6391,7 +6391,7 @@
    {
     "id": "17959903887321661",
     "title": "This lake sits fifty kilometres long and is the lowest place",
-    "views": 160,
+    "views": 169,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-03",
