@@ -1,5 +1,5 @@
 {
- "gen_at": "2026-12-04T10:59:15Z",
+ "gen_at": "2026-12-04T18:39:28Z",
  "factories": {
   "MindBlownDaily": [
    {
@@ -425,7 +425,7 @@
    {
     "id": "E89mbJflRlA",
     "title": "High Altitude Whistle #shorts",
-    "views": 1390,
+    "views": 1392,
     "likes": 20,
     "comments": 0,
     "published": "2026-10-15",
@@ -755,7 +755,7 @@
    {
     "id": "17927506137263272",
     "title": "Pull nine G in a fighter jet and your sight shuts down in st",
-    "views": 2181,
+    "views": 2182,
     "likes": 31,
     "comments": 0,
     "published": "2026-11-26",
@@ -795,7 +795,7 @@
    {
     "id": "18133684444882883",
     "title": "You're freezing and someone hands you a drink. Does it warm ",
-    "views": 1488,
+    "views": 1491,
     "likes": 11,
     "comments": 0,
     "published": "2026-11-19",
@@ -1245,8 +1245,8 @@
    {
     "id": "18140074054537122",
     "title": "Week by week: how your stamina, heart, muscles and blood pre",
-    "views": 411,
-    "likes": 3,
+    "views": 412,
+    "likes": 2,
     "comments": 0,
     "published": "2026-10-02",
     "link": "https://www.instagram.com/reel/Dd_HTXtEnM3/",
@@ -1377,7 +1377,7 @@
    {
     "id": "hpm4_23cYSM",
     "title": "Suddenly Rich · Part 2: The Suit #shorts",
-    "views": 393,
+    "views": 396,
     "likes": 17,
     "comments": 1,
     "published": "2026-10-24",
@@ -1427,7 +1427,7 @@
    {
     "id": "7702952694411021590",
     "title": "You won $100 million. After taxes, how much can you actually spend every year? The Suddenly Rich finale: the 4% rule. A rule of thumb, not financial advice. Follow for the next story, and comment what it should be. #SuddenlyRich #money #lottery #finance #personalfinance Music: \"Crypto\" - Kevin MacLeod (incompetech.com) · Licensed under CC BY 4.0",
-    "views": 272,
+    "views": 273,
     "likes": 7,
     "comments": 0,
     "published": "2026-10-31",
@@ -1437,7 +1437,7 @@
    {
     "id": "7702493725171420438",
     "title": "You walked away from the $400,000 car. Then everyone sent you the same scary headline. Part 8 drops tomorrow. Follow so you don't miss it. #SuddenlyRich #money #lottery #finance",
-    "views": 256,
+    "views": 257,
     "likes": 16,
     "comments": 0,
     "published": "2026-10-30",
@@ -1789,9 +1789,19 @@
   ],
   "BrainHeist": [
    {
+    "id": "wu6-hrE4cyw",
+    "title": "5 Machines Make 5 Gears in 5 Minutes. How Long for 100? ($5,000,000 Riddle) #shorts",
+    "views": 16,
+    "likes": 1,
+    "comments": 0,
+    "published": "2026-12-04",
+    "link": "https://www.youtube.com/watch?v=wu6-hrE4cyw",
+    "platform": "youtube"
+   },
+   {
     "id": "52uLg_nV7s0",
     "title": "The $1.10 Trap: 90% Get This Wrong for $1,000,000 #shorts",
-    "views": 492,
+    "views": 474,
     "likes": 4,
     "comments": 0,
     "published": "2026-12-03",
@@ -1801,7 +1811,7 @@
    {
     "id": "zVM2igoMhTE",
     "title": "The Slowest Camel Wins #shorts",
-    "views": 43,
+    "views": 44,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-02",
@@ -1851,7 +1861,7 @@
    {
     "id": "NVNPk0DBFLg",
     "title": "The Horse Race With No Stopwatch #shorts",
-    "views": 95,
+    "views": 96,
     "likes": 0,
     "comments": 0,
     "published": "2026-11-27",
@@ -1901,7 +1911,7 @@
    {
     "id": "okFjoqVrZsA",
     "title": "Seven Sisters, One Brother #shorts",
-    "views": 2,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "published": "2026-11-22",
@@ -2276,16 +2286,6 @@
     "comments": 0,
     "published": "2026-08-08",
     "link": "https://www.youtube.com/watch?v=-ArpuYYJ-bk",
-    "platform": "youtube"
-   },
-   {
-    "id": "U0qHC_24nkQ",
-    "title": "9 Balls. 1 Is Heavier. You Get 2 Weighings. #shorts",
-    "views": 180,
-    "likes": 3,
-    "comments": 0,
-    "published": "2026-08-02",
-    "link": "https://www.youtube.com/watch?v=U0qHC_24nkQ",
     "platform": "youtube"
    },
    {
@@ -4055,7 +4055,7 @@
    {
     "id": "YFfKbbw3njw",
     "title": "Alaska Ice Cave Secrets #shorts",
-    "views": 252,
+    "views": 253,
     "likes": 3,
     "comments": 0,
     "published": "2026-09-14",
@@ -6151,9 +6151,9 @@
    {
     "id": "eeL-Ihz0h6A",
     "title": "Mount Roraima from space · ORBIT #026",
-    "views": 433,
-    "likes": 8,
-    "comments": 0,
+    "views": 1035,
+    "likes": 12,
+    "comments": 1,
     "published": "2026-12-04",
     "link": "https://www.youtube.com/watch?v=eeL-Ihz0h6A",
     "platform": "youtube"
@@ -6161,7 +6161,7 @@
    {
     "id": "JFOUP1iBqe4",
     "title": "Dead Sea from space · ORBIT #025",
-    "views": 1107,
+    "views": 1060,
     "likes": 12,
     "comments": 1,
     "published": "2026-12-03",
@@ -6171,7 +6171,7 @@
    {
     "id": "MyfXz4h7VQg",
     "title": "Salar de Uyuni from space · ORBIT #024",
-    "views": 1074,
+    "views": 1075,
     "likes": 10,
     "comments": 1,
     "published": "2026-12-02",
@@ -6191,7 +6191,7 @@
    {
     "id": "TK32iGUuZgI",
     "title": "Uluru from space · ORBIT #022",
-    "views": 1294,
+    "views": 1295,
     "likes": 15,
     "comments": 0,
     "published": "2026-11-30",
@@ -6211,7 +6211,7 @@
    {
     "id": "Mn8dJxKOBsI",
     "title": "Meteor Crater from space · ORBIT #020",
-    "views": 4255,
+    "views": 4265,
     "likes": 44,
     "comments": 1,
     "published": "2026-11-28",
@@ -6221,7 +6221,7 @@
    {
     "id": "f-vJbBspQeg",
     "title": "Giza Pyramids from space · ORBIT #019",
-    "views": 161,
+    "views": 162,
     "likes": 1,
     "comments": 0,
     "published": "2026-11-27",
@@ -6261,7 +6261,7 @@
    {
     "id": "PtmzSIXwhbI",
     "title": "Hashima Island from space · ORBIT #015",
-    "views": 1136,
+    "views": 1137,
     "likes": 16,
     "comments": 0,
     "published": "2026-11-23",
@@ -6281,7 +6281,7 @@
    {
     "id": "TfFnTz7kTHI",
     "title": "Palm Jumeirah from space · ORBIT #013",
-    "views": 1276,
+    "views": 1277,
     "likes": 4,
     "comments": 0,
     "published": "2026-11-21",
@@ -6371,7 +6371,7 @@
    {
     "id": "_8U8wLB0yuI",
     "title": "Nazca Lines from space · ORBIT #004",
-    "views": 1155,
+    "views": 1156,
     "likes": 15,
     "comments": 0,
     "published": "2026-11-07",
@@ -6411,7 +6411,7 @@
    {
     "id": "17982335451140691",
     "title": "This flat‑topped mountain rises over two thousand eight hund",
-    "views": 139,
+    "views": 143,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-04",
