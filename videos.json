@@ -1,5 +1,5 @@
 {
- "gen_at": "2026-12-03T21:25:35Z",
+ "gen_at": "2026-12-04T10:59:15Z",
  "factories": {
   "MindBlownDaily": [
    {
@@ -15,7 +15,7 @@
    {
     "id": "2mu6kZJVthM",
     "title": "The Hole In Your Vision #shorts",
-    "views": 1245,
+    "views": 1252,
     "likes": 3,
     "comments": 0,
     "published": "2026-11-30",
@@ -306,7 +306,7 @@
     "id": "jBFEnEA-Xvo",
     "title": "Night On Everest #shorts",
     "views": 1064,
-    "likes": 19,
+    "likes": 18,
     "comments": 1,
     "published": "2026-10-29",
     "link": "https://www.youtube.com/watch?v=jBFEnEA-Xvo",
@@ -1287,7 +1287,7 @@
    {
     "id": "vDB96t0T4YI",
     "title": "Suddenly Rich S2 · Part 3: Four A.M. #shorts",
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "published": "2026-11-16",
@@ -1297,7 +1297,7 @@
    {
     "id": "hZnj3X9d4kY",
     "title": "Suddenly Rich S2 · Part 2: Two A.M. #shorts",
-    "views": 23,
+    "views": 24,
     "likes": 2,
     "comments": 0,
     "published": "2026-11-07",
@@ -1791,8 +1791,8 @@
    {
     "id": "52uLg_nV7s0",
     "title": "The $1.10 Trap: 90% Get This Wrong for $1,000,000 #shorts",
-    "views": 352,
-    "likes": 11,
+    "views": 492,
+    "likes": 4,
     "comments": 0,
     "published": "2026-12-03",
     "link": "https://www.youtube.com/watch?v=52uLg_nV7s0",
@@ -4225,7 +4225,7 @@
    {
     "id": "XGXZ_ClrcWo",
     "title": "Hidden Ice Cave of Vatnajökull #shorts",
-    "views": 141,
+    "views": 142,
     "likes": 1,
     "comments": 0,
     "published": "2026-09-08",
@@ -4675,6 +4675,16 @@
   ],
   "NextByte": [
    {
+    "id": "EYwi6VoEuRk",
+    "title": "The club that billed your silence",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-12-04",
+    "link": "https://www.youtube.com/watch?v=EYwi6VoEuRk",
+    "platform": "youtube"
+   },
+   {
     "id": "Jn0uE0UaWG0",
     "title": "The razor that sold the blades",
     "views": 16,
@@ -5079,7 +5089,7 @@
    {
     "id": "0n0E7Kdr7sQ",
     "title": "Missing Masterpieces from a Paris Museum #shorts",
-    "views": 16,
+    "views": 17,
     "likes": 0,
     "comments": 0,
     "published": "2026-11-04",
@@ -6139,10 +6149,20 @@
   ],
   "Curio": [
    {
+    "id": "eeL-Ihz0h6A",
+    "title": "Mount Roraima from space · ORBIT #026",
+    "views": 433,
+    "likes": 8,
+    "comments": 0,
+    "published": "2026-12-04",
+    "link": "https://www.youtube.com/watch?v=eeL-Ihz0h6A",
+    "platform": "youtube"
+   },
+   {
     "id": "JFOUP1iBqe4",
     "title": "Dead Sea from space · ORBIT #025",
-    "views": 1094,
-    "likes": 13,
+    "views": 1107,
+    "likes": 12,
     "comments": 1,
     "published": "2026-12-03",
     "link": "https://www.youtube.com/watch?v=JFOUP1iBqe4",
@@ -6151,7 +6171,7 @@
    {
     "id": "MyfXz4h7VQg",
     "title": "Salar de Uyuni from space · ORBIT #024",
-    "views": 1061,
+    "views": 1074,
     "likes": 10,
     "comments": 1,
     "published": "2026-12-02",
@@ -6171,7 +6191,7 @@
    {
     "id": "TK32iGUuZgI",
     "title": "Uluru from space · ORBIT #022",
-    "views": 1292,
+    "views": 1294,
     "likes": 15,
     "comments": 0,
     "published": "2026-11-30",
@@ -6191,7 +6211,7 @@
    {
     "id": "Mn8dJxKOBsI",
     "title": "Meteor Crater from space · ORBIT #020",
-    "views": 4245,
+    "views": 4255,
     "likes": 44,
     "comments": 1,
     "published": "2026-11-28",
@@ -6231,7 +6251,7 @@
    {
     "id": "h06XaDQyBSA",
     "title": "Great Salt Lake from space · ORBIT #016",
-    "views": 1493,
+    "views": 1494,
     "likes": 23,
     "comments": 0,
     "published": "2026-11-24",
@@ -6301,7 +6321,7 @@
    {
     "id": "FBXi-g4vNoc",
     "title": "Socotra from space · ORBIT #009",
-    "views": 1186,
+    "views": 1187,
     "likes": 24,
     "comments": 0,
     "published": "2026-11-12",
@@ -6371,7 +6391,7 @@
    {
     "id": "swceKGBOubo",
     "title": "Vredefort Dome from space · ORBIT #002",
-    "views": 1400,
+    "views": 1402,
     "likes": 15,
     "comments": 0,
     "published": "2026-11-05",
@@ -6387,6 +6407,16 @@
     "published": "2026-11-02",
     "link": "https://www.youtube.com/watch?v=LnBkDYg2GLY",
     "platform": "youtube"
+   },
+   {
+    "id": "17982335451140691",
+    "title": "This flat‑topped mountain rises over two thousand eight hund",
+    "views": 139,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-12-04",
+    "link": "https://www.instagram.com/reel/DghViIjtSQs/",
+    "platform": "instagram"
    },
    {
     "id": "17959903887321661",
