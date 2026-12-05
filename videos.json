@@ -1,5 +1,5 @@
 {
- "gen_at": "2026-12-05T03:29:10Z",
+ "gen_at": "2026-12-05T18:36:28Z",
  "factories": {
   "MindBlownDaily": [
    {
@@ -975,7 +975,7 @@
    {
     "id": "18096209804482737",
     "title": "No food, no water, no bathroom for months: how a bear's body",
-    "views": 2330,
+    "views": 2331,
     "likes": 39,
     "comments": 0,
     "published": "2026-11-01",
@@ -1297,7 +1297,7 @@
    {
     "id": "hZnj3X9d4kY",
     "title": "Suddenly Rich S2 · Part 2: Two A.M. #shorts",
-    "views": 24,
+    "views": 27,
     "likes": 2,
     "comments": 0,
     "published": "2026-11-07",
@@ -1377,7 +1377,7 @@
    {
     "id": "hpm4_23cYSM",
     "title": "Suddenly Rich · Part 2: The Suit #shorts",
-    "views": 396,
+    "views": 397,
     "likes": 17,
     "comments": 1,
     "published": "2026-10-24",
@@ -1789,9 +1789,19 @@
   ],
   "BrainHeist": [
    {
+    "id": "w9eY-MsJcW4",
+    "title": "A Hen and a Half #shorts",
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-12-05",
+    "link": "https://www.youtube.com/watch?v=w9eY-MsJcW4",
+    "platform": "youtube"
+   },
+   {
     "id": "wu6-hrE4cyw",
     "title": "5 Machines Make 5 Gears in 5 Minutes. How Long for 100? ($5,000,000 Riddle) #shorts",
-    "views": 81,
+    "views": 112,
     "likes": 3,
     "comments": 0,
     "published": "2026-12-04",
@@ -1801,7 +1811,7 @@
    {
     "id": "52uLg_nV7s0",
     "title": "The $1.10 Trap: 90% Get This Wrong for $1,000,000 #shorts",
-    "views": 475,
+    "views": 476,
     "likes": 4,
     "comments": 0,
     "published": "2026-12-03",
@@ -1891,7 +1901,7 @@
    {
     "id": "mpOVQeu3sKc",
     "title": "The Brick That Weighs Itself #shorts",
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "published": "2026-11-24",
@@ -1991,7 +2001,7 @@
    {
     "id": "BQIH20hhBpc",
     "title": "Racing Trains and a Gold Bar #shorts",
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "published": "2026-11-14",
@@ -2279,16 +2289,6 @@
     "platform": "youtube"
    },
    {
-    "id": "-ArpuYYJ-bk",
-    "title": "3 Switches, 1 Bulb Upstairs, ONE Trip - Win A $10,000,000 Mansion. #shorts",
-    "views": 214,
-    "likes": 9,
-    "comments": 0,
-    "published": "2026-08-08",
-    "link": "https://www.youtube.com/watch?v=-ArpuYYJ-bk",
-    "platform": "youtube"
-   },
-   {
     "id": "7714758322070686999",
     "title": "Two riders, two camels, and a $2,000,000 chest for whoever's camel reaches the gate LAST. So nobody moves for days... until two whispered words turn the standoff into a full-speed race. Can you guess the two words before the reveal? #riddle #brainteaser #puzzle #logicpuzzle #brainheist  Music: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0",
     "views": 642,
@@ -2441,7 +2441,7 @@
    {
     "id": "7704689164092230934",
     "title": "Pick any number from 1 to 31, point at the cards that hold it, and I name it in 3 seconds. Can you crack the trick before the vault slams shut? #riddle #brainteaser #puzzle #logicpuzzle #brainheist  Music: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0",
-    "views": 779,
+    "views": 780,
     "likes": 7,
     "comments": 1,
     "published": "2026-11-05",
@@ -3943,7 +3943,7 @@
    {
     "id": "6nyEk4jqoco",
     "title": "Can Drinking Onion Water Boost Your Health? #shorts",
-    "views": 86,
+    "views": 88,
     "likes": 1,
     "comments": 0,
     "published": "2026-08-24",
@@ -4085,7 +4085,7 @@
    {
     "id": "MMJq8DTJ_Po",
     "title": "Glacial Mirror of Lake St. Moritz #shorts",
-    "views": 171,
+    "views": 172,
     "likes": 3,
     "comments": 0,
     "published": "2026-09-13",
@@ -4165,7 +4165,7 @@
    {
     "id": "VmPYM8zhoxs",
     "title": "Red Sands of Saudi Arabia #shorts",
-    "views": 48,
+    "views": 49,
     "likes": 0,
     "comments": 0,
     "published": "2026-09-10",
@@ -4674,6 +4674,16 @@
    }
   ],
   "NextByte": [
+   {
+    "id": "lU7FtnAycQk",
+    "title": "The bag that cost more later",
+    "views": 45,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-12-05",
+    "link": "https://www.youtube.com/watch?v=lU7FtnAycQk",
+    "platform": "youtube"
+   },
    {
     "id": "EYwi6VoEuRk",
     "title": "The club that billed your silence",
@@ -6149,9 +6159,19 @@
   ],
   "Curio": [
    {
+    "id": "xV9CznY6jN0",
+    "title": "Tsingy de Bemaraha National Park from space · ORBIT #027",
+    "views": 944,
+    "likes": 5,
+    "comments": 0,
+    "published": "2026-12-05",
+    "link": "https://www.youtube.com/watch?v=xV9CznY6jN0",
+    "platform": "youtube"
+   },
+   {
     "id": "eeL-Ihz0h6A",
     "title": "Mount Roraima from space · ORBIT #026",
-    "views": 1049,
+    "views": 1050,
     "likes": 12,
     "comments": 1,
     "published": "2026-12-04",
@@ -6161,7 +6181,7 @@
    {
     "id": "JFOUP1iBqe4",
     "title": "Dead Sea from space · ORBIT #025",
-    "views": 1072,
+    "views": 1081,
     "likes": 12,
     "comments": 1,
     "published": "2026-12-03",
@@ -6181,7 +6201,7 @@
    {
     "id": "aRazz5XcbFE",
     "title": "Lake Retba from space · ORBIT #023",
-    "views": 544,
+    "views": 545,
     "likes": 1,
     "comments": 0,
     "published": "2026-12-01",
@@ -6201,7 +6221,7 @@
    {
     "id": "A0IQAfisnnQ",
     "title": "Bingham Canyon Mine from space · ORBIT #021",
-    "views": 1289,
+    "views": 1290,
     "likes": 7,
     "comments": 0,
     "published": "2026-11-29",
@@ -6211,7 +6231,7 @@
    {
     "id": "Mn8dJxKOBsI",
     "title": "Meteor Crater from space · ORBIT #020",
-    "views": 4278,
+    "views": 4289,
     "likes": 44,
     "comments": 1,
     "published": "2026-11-28",
@@ -6341,7 +6361,7 @@
    {
     "id": "HnR1eDxVjZc",
     "title": "Danakil Depression from space · ORBIT #007",
-    "views": 995,
+    "views": 997,
     "likes": 9,
     "comments": 0,
     "published": "2026-11-10",
@@ -6409,9 +6429,19 @@
     "platform": "youtube"
    },
    {
+    "id": "18124612481055199",
+    "title": "These limestone needles are too sharp for anyone to walk bar",
+    "views": 1060,
+    "likes": 4,
+    "comments": 0,
+    "published": "2026-12-05",
+    "link": "https://www.instagram.com/reel/Dgj6Y-ohv1r/",
+    "platform": "instagram"
+   },
+   {
     "id": "17982335451140691",
     "title": "This flat‑topped mountain rises over two thousand eight hund",
-    "views": 148,
+    "views": 157,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-04",
