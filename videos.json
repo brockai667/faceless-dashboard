@@ -1,5 +1,5 @@
 {
- "gen_at": "2026-12-06T03:06:25Z",
+ "gen_at": "2026-12-06T18:29:10Z",
  "factories": {
   "MindBlownDaily": [
    {
@@ -15,7 +15,7 @@
    {
     "id": "2mu6kZJVthM",
     "title": "The Hole In Your Vision #shorts",
-    "views": 1252,
+    "views": 1253,
     "likes": 3,
     "comments": 0,
     "published": "2026-11-30",
@@ -605,7 +605,7 @@
    {
     "id": "7707255453763259670",
     "title": "See how skipping dessert reshapes your body from hunger to health. #Health #Science #Diet #MindBlown Not medical advice. Music: \"Inspired\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
-    "views": 829,
+    "views": 830,
     "likes": 5,
     "comments": 0,
     "published": "2026-11-12",
@@ -795,7 +795,7 @@
    {
     "id": "18133684444882883",
     "title": "You're freezing and someone hands you a drink. Does it warm ",
-    "views": 1497,
+    "views": 1499,
     "likes": 11,
     "comments": 0,
     "published": "2026-11-19",
@@ -805,7 +805,7 @@
    {
     "id": "17990723196084884",
     "title": "A rip current is dragging you out to sea. Your first move de",
-    "views": 1941,
+    "views": 1942,
     "likes": 9,
     "comments": 0,
     "published": "2026-11-18",
@@ -925,7 +925,7 @@
    {
     "id": "18110356163239441",
     "title": "Faster than sound with no plane around you: what a jump from",
-    "views": 1260,
+    "views": 1261,
     "likes": 4,
     "comments": 0,
     "published": "2026-11-06",
@@ -1297,7 +1297,7 @@
    {
     "id": "hZnj3X9d4kY",
     "title": "Suddenly Rich S2 · Part 2: Two A.M. #shorts",
-    "views": 27,
+    "views": 28,
     "likes": 2,
     "comments": 0,
     "published": "2026-11-07",
@@ -1789,9 +1789,19 @@
   ],
   "BrainHeist": [
    {
+    "id": "zhplMVMDiVw",
+    "title": "The Impossible Second Lap #shorts",
+    "views": 15,
+    "likes": 1,
+    "comments": 0,
+    "published": "2026-12-06",
+    "link": "https://www.youtube.com/watch?v=zhplMVMDiVw",
+    "platform": "youtube"
+   },
+   {
     "id": "w9eY-MsJcW4",
     "title": "A Hen and a Half #shorts",
-    "views": 1,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-05",
@@ -1801,7 +1811,7 @@
    {
     "id": "wu6-hrE4cyw",
     "title": "5 Machines Make 5 Gears in 5 Minutes. How Long for 100? ($5,000,000 Riddle) #shorts",
-    "views": 122,
+    "views": 134,
     "likes": 3,
     "comments": 0,
     "published": "2026-12-04",
@@ -1841,7 +1851,7 @@
    {
     "id": "9xrSMo71ROI",
     "title": "Five Pirates, 100 Gold Coins #shorts",
-    "views": 29,
+    "views": 30,
     "likes": 0,
     "comments": 0,
     "published": "2026-11-30",
@@ -1891,7 +1901,7 @@
    {
     "id": "Ry-1Tl9sD0Y",
     "title": "The Soda Stand Loophole #shorts",
-    "views": 12,
+    "views": 14,
     "likes": 0,
     "comments": 0,
     "published": "2026-11-25",
@@ -1982,7 +1992,7 @@
     "id": "SnU11FD2EjE",
     "title": "The Bookworm's Secret Tunnel #shorts",
     "views": 990,
-    "likes": 15,
+    "likes": 14,
     "comments": 0,
     "published": "2026-11-16",
     "link": "https://www.youtube.com/watch?v=SnU11FD2EjE",
@@ -2279,16 +2289,6 @@
     "platform": "youtube"
    },
    {
-    "id": "MuAdOACZodw",
-    "title": "2 Orbs, 100 Floors, 14 Drops - Can You Find The Exact Floor? #shorts",
-    "views": 673,
-    "likes": 13,
-    "comments": 1,
-    "published": "2026-08-10",
-    "link": "https://www.youtube.com/watch?v=MuAdOACZodw",
-    "platform": "youtube"
-   },
-   {
     "id": "7714758322070686999",
     "title": "Two riders, two camels, and a $2,000,000 chest for whoever's camel reaches the gate LAST. So nobody moves for days... until two whispered words turn the standoff into a full-speed race. Can you guess the two words before the reveal? #riddle #brainteaser #puzzle #logicpuzzle #brainheist  Music: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0",
     "views": 642,
@@ -2481,7 +2481,7 @@
    {
     "id": "7702494736963276034",
     "title": "A chest of diamonds worth a million is yours if all four of them reach the far bank. Each soldier weighs 100 kg, each kid weighs 50, the boat holds exactly 100 kg, and nobody can swim. Nine crossings do it. Can you see how? #riddle #brainteaser #puzzle #logicpuzzle #brainheist  Music: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0",
-    "views": 1011,
+    "views": 1015,
     "likes": 7,
     "comments": 0,
     "published": "2026-10-30",
@@ -3593,7 +3593,7 @@
    {
     "id": "_5XLshE7ZMw",
     "title": "Rare Steak Nutrient Myth #shorts",
-    "views": 1019,
+    "views": 1020,
     "likes": 8,
     "comments": 0,
     "published": "2026-09-10",
@@ -4115,7 +4115,7 @@
    {
     "id": "0iVYUbAu9Qk",
     "title": "Badain Jaran Singing Sand Dunes #shorts",
-    "views": 167,
+    "views": 168,
     "likes": 1,
     "comments": 0,
     "published": "2026-09-12",
@@ -4675,9 +4675,19 @@
   ],
   "NextByte": [
    {
+    "id": "AlVdj1gu5bs",
+    "title": "The tiny price that never stops",
+    "views": 8,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-12-06",
+    "link": "https://www.youtube.com/watch?v=AlVdj1gu5bs",
+    "platform": "youtube"
+   },
+   {
     "id": "lU7FtnAycQk",
     "title": "The bag that cost more later",
-    "views": 65,
+    "views": 79,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-05",
@@ -6159,6 +6169,16 @@
   ],
   "Curio": [
    {
+    "id": "dqzurc0uNPU",
+    "title": "Zhangjiajie National Forest Park from space · ORBIT #028",
+    "views": 1005,
+    "likes": 10,
+    "comments": 0,
+    "published": "2026-12-06",
+    "link": "https://www.youtube.com/watch?v=dqzurc0uNPU",
+    "platform": "youtube"
+   },
+   {
     "id": "xV9CznY6jN0",
     "title": "Tsingy de Bemaraha National Park from space · ORBIT #027",
     "views": 970,
@@ -6171,7 +6191,7 @@
    {
     "id": "eeL-Ihz0h6A",
     "title": "Mount Roraima from space · ORBIT #026",
-    "views": 1050,
+    "views": 1051,
     "likes": 12,
     "comments": 1,
     "published": "2026-12-04",
@@ -6181,7 +6201,7 @@
    {
     "id": "JFOUP1iBqe4",
     "title": "Dead Sea from space · ORBIT #025",
-    "views": 1081,
+    "views": 1082,
     "likes": 12,
     "comments": 1,
     "published": "2026-12-03",
@@ -6191,7 +6211,7 @@
    {
     "id": "MyfXz4h7VQg",
     "title": "Salar de Uyuni from space · ORBIT #024",
-    "views": 1075,
+    "views": 1072,
     "likes": 10,
     "comments": 1,
     "published": "2026-12-02",
@@ -6211,7 +6231,7 @@
    {
     "id": "TK32iGUuZgI",
     "title": "Uluru from space · ORBIT #022",
-    "views": 1300,
+    "views": 1307,
     "likes": 15,
     "comments": 0,
     "published": "2026-11-30",
@@ -6221,7 +6241,7 @@
    {
     "id": "A0IQAfisnnQ",
     "title": "Bingham Canyon Mine from space · ORBIT #021",
-    "views": 1290,
+    "views": 1291,
     "likes": 7,
     "comments": 0,
     "published": "2026-11-29",
@@ -6231,7 +6251,7 @@
    {
     "id": "Mn8dJxKOBsI",
     "title": "Meteor Crater from space · ORBIT #020",
-    "views": 4292,
+    "views": 4300,
     "likes": 44,
     "comments": 1,
     "published": "2026-11-28",
@@ -6281,7 +6301,7 @@
    {
     "id": "PtmzSIXwhbI",
     "title": "Hashima Island from space · ORBIT #015",
-    "views": 1137,
+    "views": 1138,
     "likes": 16,
     "comments": 0,
     "published": "2026-11-23",
@@ -6371,7 +6391,7 @@
    {
     "id": "e6dJINSDFIk",
     "title": "Lake Hillier from space · ORBIT #006",
-    "views": 1071,
+    "views": 1075,
     "likes": 30,
     "comments": 0,
     "published": "2026-11-09",
@@ -6401,7 +6421,7 @@
    {
     "id": "aDvO8iLSUZo",
     "title": "Racetrack Playa from space · ORBIT #003",
-    "views": 318,
+    "views": 319,
     "likes": 4,
     "comments": 0,
     "published": "2026-11-06",
@@ -6429,9 +6449,19 @@
     "platform": "youtube"
    },
    {
+    "id": "18028817960929641",
+    "title": "This park spans three hundred ninety seven point five square",
+    "views": 194,
+    "likes": 1,
+    "comments": 0,
+    "published": "2026-12-06",
+    "link": "https://www.instagram.com/reel/DgmfEqoMQjZ/",
+    "platform": "instagram"
+   },
+   {
     "id": "18124612481055199",
     "title": "These limestone needles are too sharp for anyone to walk bar",
-    "views": 1118,
+    "views": 1120,
     "likes": 4,
     "comments": 0,
     "published": "2026-12-05",
