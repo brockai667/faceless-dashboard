@@ -1,5 +1,5 @@
 {
- "gen_at": "2026-12-07T03:10:36Z",
+ "gen_at": "2026-12-07T23:32:12Z",
  "factories": {
   "MindBlownDaily": [
    {
@@ -575,7 +575,7 @@
    {
     "id": "7708376949097368854",
     "title": "Stranded in the desert with one bottle of water: save it or drink it? Most people pick wrong. #desert #survival #water #science #mindblown Not medical advice. Music: \"Echoes of Time\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
-    "views": 831,
+    "views": 833,
     "likes": 17,
     "comments": 0,
     "published": "2026-11-15",
@@ -815,7 +815,7 @@
    {
     "id": "18643222189045320",
     "title": "The cable snaps and you jump at the last second. Here is how",
-    "views": 2613,
+    "views": 2615,
     "likes": 23,
     "comments": 0,
     "published": "2026-11-17",
@@ -975,7 +975,7 @@
    {
     "id": "18096209804482737",
     "title": "No food, no water, no bathroom for months: how a bear's body",
-    "views": 2332,
+    "views": 2335,
     "likes": 39,
     "comments": 0,
     "published": "2026-11-01",
@@ -1297,7 +1297,7 @@
    {
     "id": "hZnj3X9d4kY",
     "title": "Suddenly Rich S2 · Part 2: Two A.M. #shorts",
-    "views": 30,
+    "views": 33,
     "likes": 2,
     "comments": 0,
     "published": "2026-11-07",
@@ -1789,9 +1789,19 @@
   ],
   "BrainHeist": [
    {
+    "id": "fH0RvallaK4",
+    "title": "The Overtake Everyone Gets Wrong #shorts",
+    "views": 26,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-12-07",
+    "link": "https://www.youtube.com/watch?v=fH0RvallaK4",
+    "platform": "youtube"
+   },
+   {
     "id": "zhplMVMDiVw",
     "title": "The Impossible Second Lap #shorts",
-    "views": 19,
+    "views": 25,
     "likes": 1,
     "comments": 0,
     "published": "2026-12-06",
@@ -1801,7 +1811,7 @@
    {
     "id": "w9eY-MsJcW4",
     "title": "A Hen and a Half #shorts",
-    "views": 1,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-05",
@@ -1931,7 +1941,7 @@
    {
     "id": "okFjoqVrZsA",
     "title": "Seven Sisters, One Brother #shorts",
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "published": "2026-11-22",
@@ -1941,7 +1951,7 @@
    {
     "id": "CwkDwJc4rTs",
     "title": "The Shepherd's Trick Question #shorts",
-    "views": 1,
+    "views": 2,
     "likes": 1,
     "comments": 0,
     "published": "2026-11-21",
@@ -2279,19 +2289,9 @@
     "platform": "youtube"
    },
    {
-    "id": "S4ApfywSrDQ",
-    "title": "10 Hats, One Word Each — Save 9 People or Lose $700,000 #shorts",
-    "views": 247,
-    "likes": 10,
-    "comments": 0,
-    "published": "2026-08-15",
-    "link": "https://www.youtube.com/watch?v=S4ApfywSrDQ",
-    "platform": "youtube"
-   },
-   {
     "id": "7716302103785901334",
     "title": "You drive 1 km at 30 km/h. How fast must the second km be to average 60? Almost everyone says 90 - and loses a $1,000,000 cube of cash. #riddle #brainteaser #puzzle #logicpuzzle #brainheist  Music: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0",
-    "views": 692,
+    "views": 704,
     "likes": 20,
     "comments": 2,
     "published": "2026-12-06",
@@ -2411,7 +2411,7 @@
    {
     "id": "7706310604927077654",
     "title": "A monk climbs up one day and walks down the next. Is there one spot he passes at the exact same time both days? Solve it for $500,000 in gold. #riddle #brainteaser #puzzle #logicpuzzle #brainheist  Music: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0",
-    "views": 886,
+    "views": 887,
     "likes": 12,
     "comments": 0,
     "published": "2026-11-09",
@@ -4375,7 +4375,7 @@
    {
     "id": "l6XuEye2cRc",
     "title": "The Giant Stone Forest of Shilin, China #shorts",
-    "views": 58,
+    "views": 60,
     "likes": 1,
     "comments": 0,
     "published": "2026-09-03",
@@ -4675,6 +4675,16 @@
   ],
   "NextByte": [
    {
+    "id": "1qJTN9IJnxQ",
+    "title": "The price that barely went up",
+    "views": 7,
+    "likes": 1,
+    "comments": 0,
+    "published": "2026-12-07",
+    "link": "https://www.youtube.com/watch?v=1qJTN9IJnxQ",
+    "platform": "youtube"
+   },
+   {
     "id": "AlVdj1gu5bs",
     "title": "The tiny price that never stops",
     "views": 8,
@@ -4687,7 +4697,7 @@
    {
     "id": "lU7FtnAycQk",
     "title": "The bag that cost more later",
-    "views": 82,
+    "views": 84,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-05",
@@ -6169,9 +6179,19 @@
   ],
   "Curio": [
    {
+    "id": "aQ8IKk9Vudk",
+    "title": "Uffington White Horse from space · ORBIT #029",
+    "views": 1064,
+    "likes": 12,
+    "comments": 0,
+    "published": "2026-12-07",
+    "link": "https://www.youtube.com/watch?v=aQ8IKk9Vudk",
+    "platform": "youtube"
+   },
+   {
     "id": "dqzurc0uNPU",
     "title": "Zhangjiajie National Forest Park from space · ORBIT #028",
-    "views": 1017,
+    "views": 1024,
     "likes": 10,
     "comments": 0,
     "published": "2026-12-06",
@@ -6181,7 +6201,7 @@
    {
     "id": "xV9CznY6jN0",
     "title": "Tsingy de Bemaraha National Park from space · ORBIT #027",
-    "views": 971,
+    "views": 1033,
     "likes": 5,
     "comments": 0,
     "published": "2026-12-05",
@@ -6191,7 +6211,7 @@
    {
     "id": "eeL-Ihz0h6A",
     "title": "Mount Roraima from space · ORBIT #026",
-    "views": 1051,
+    "views": 1056,
     "likes": 12,
     "comments": 1,
     "published": "2026-12-04",
@@ -6231,7 +6251,7 @@
    {
     "id": "TK32iGUuZgI",
     "title": "Uluru from space · ORBIT #022",
-    "views": 1317,
+    "views": 1325,
     "likes": 16,
     "comments": 0,
     "published": "2026-11-30",
@@ -6251,7 +6271,7 @@
    {
     "id": "Mn8dJxKOBsI",
     "title": "Meteor Crater from space · ORBIT #020",
-    "views": 4305,
+    "views": 4313,
     "likes": 44,
     "comments": 1,
     "published": "2026-11-28",
@@ -6261,7 +6281,7 @@
    {
     "id": "f-vJbBspQeg",
     "title": "Giza Pyramids from space · ORBIT #019",
-    "views": 163,
+    "views": 164,
     "likes": 1,
     "comments": 0,
     "published": "2026-11-27",
@@ -6431,7 +6451,7 @@
    {
     "id": "swceKGBOubo",
     "title": "Vredefort Dome from space · ORBIT #002",
-    "views": 1404,
+    "views": 1405,
     "likes": 15,
     "comments": 0,
     "published": "2026-11-05",
@@ -6441,12 +6461,22 @@
    {
     "id": "LnBkDYg2GLY",
     "title": "Great Blue Hole from space · ORBIT #001",
-    "views": 2399,
+    "views": 2400,
     "likes": 47,
     "comments": 1,
     "published": "2026-11-02",
     "link": "https://www.youtube.com/watch?v=LnBkDYg2GLY",
     "platform": "youtube"
+   },
+   {
+    "id": "18149737528598804",
+    "title": "This horse is the oldest chalk figure in Britain. The Uffing",
+    "views": 162,
+    "likes": 2,
+    "comments": 0,
+    "published": "2026-12-07",
+    "link": "https://www.instagram.com/reel/DgpD4lICjz1/",
+    "platform": "instagram"
    },
    {
     "id": "18028817960929641",
