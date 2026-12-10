@@ -1,5 +1,5 @@
 {
- "gen_at": "2026-12-10T06:01:00Z",
+ "gen_at": "2026-12-10T10:16:38Z",
  "factories": {
   "MindBlownDaily": [
    {
@@ -1791,7 +1791,7 @@
    {
     "id": "lqngHl2t2cU",
     "title": "The $1,000,000 Jar Riddle Almost Everyone Gets Wrong #shorts",
-    "views": 61,
+    "views": 65,
     "likes": 1,
     "comments": 0,
     "published": "2026-12-09",
@@ -1801,7 +1801,7 @@
    {
     "id": "rc7318Dz2bs",
     "title": "The Bell Riddle Everyone Gets Wrong - $2,000,000 Chest #shorts",
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-08",
@@ -1961,7 +1961,7 @@
    {
     "id": "okFjoqVrZsA",
     "title": "Seven Sisters, One Brother #shorts",
-    "views": 7,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "published": "2026-11-22",
@@ -4675,9 +4675,19 @@
   ],
   "NextByte": [
    {
+    "id": "190TOYgeinQ",
+    "title": "The price of the pink version",
+    "views": 3,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-12-10",
+    "link": "https://www.youtube.com/watch?v=190TOYgeinQ",
+    "platform": "youtube"
+   },
+   {
     "id": "e93C7ve1p8Q",
     "title": "The outlet tag taken to court",
-    "views": 10,
+    "views": 11,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-09",
@@ -6189,9 +6199,19 @@
   ],
   "Curio": [
    {
+    "id": "8p0NnDQd9r0",
+    "title": "Kerguelen Islands from space · ORBIT #032",
+    "views": 162,
+    "likes": 2,
+    "comments": 0,
+    "published": "2026-12-10",
+    "link": "https://www.youtube.com/watch?v=8p0NnDQd9r0",
+    "platform": "youtube"
+   },
+   {
     "id": "a6x2jVD1eEg",
     "title": "Diego Garcia from space · ORBIT #031",
-    "views": 1050,
+    "views": 1086,
     "likes": 13,
     "comments": 0,
     "published": "2026-12-09",
@@ -6201,7 +6221,7 @@
    {
     "id": "Iiz41IWO1ig",
     "title": "The World from space · ORBIT #030",
-    "views": 1069,
+    "views": 1070,
     "likes": 7,
     "comments": 0,
     "published": "2026-12-08",
@@ -6221,7 +6241,7 @@
    {
     "id": "dqzurc0uNPU",
     "title": "Zhangjiajie National Forest Park from space · ORBIT #028",
-    "views": 1040,
+    "views": 1042,
     "likes": 10,
     "comments": 0,
     "published": "2026-12-06",
@@ -6281,7 +6301,7 @@
    {
     "id": "TK32iGUuZgI",
     "title": "Uluru from space · ORBIT #022",
-    "views": 1337,
+    "views": 1338,
     "likes": 16,
     "comments": 0,
     "published": "2026-11-30",
@@ -6351,7 +6371,7 @@
    {
     "id": "PtmzSIXwhbI",
     "title": "Hashima Island from space · ORBIT #015",
-    "views": 1142,
+    "views": 1143,
     "likes": 16,
     "comments": 0,
     "published": "2026-11-23",
@@ -6391,7 +6411,7 @@
    {
     "id": "AAXU0UZx2AE",
     "title": "Surtsey from space · ORBIT #011",
-    "views": 1238,
+    "views": 1242,
     "likes": 11,
     "comments": 0,
     "published": "2026-11-19",
@@ -6461,7 +6481,7 @@
    {
     "id": "_8U8wLB0yuI",
     "title": "Nazca Lines from space · ORBIT #004",
-    "views": 1159,
+    "views": 1160,
     "likes": 15,
     "comments": 0,
     "published": "2026-11-07",
@@ -6499,9 +6519,19 @@
     "platform": "youtube"
    },
    {
+    "id": "17995139240864351",
+    "title": "These islands are among the most isolated places on Earth. T",
+    "views": 148,
+    "likes": 1,
+    "comments": 0,
+    "published": "2026-12-10",
+    "link": "https://www.instagram.com/reel/DgwyS7Rpn2j/",
+    "platform": "instagram"
+   },
+   {
     "id": "17932568193186189",
     "title": "This atoll stretches sixty four kilometres, longer than any ",
-    "views": 185,
+    "views": 193,
     "likes": 1,
     "comments": 0,
     "published": "2026-12-09",
