@@ -1,5 +1,5 @@
 {
- "gen_at": "2026-12-11T07:52:11Z",
+ "gen_at": "2026-12-11T11:28:33Z",
  "factories": {
   "MindBlownDaily": [
    {
@@ -915,7 +915,7 @@
    {
     "id": "18161358115456211",
     "title": "You won't sink like in the movies, but you won't pull free e",
-    "views": 2375,
+    "views": 2376,
     "likes": 7,
     "comments": 0,
     "published": "2026-11-07",
@@ -1377,7 +1377,7 @@
    {
     "id": "hpm4_23cYSM",
     "title": "Suddenly Rich · Part 2: The Suit #shorts",
-    "views": 405,
+    "views": 406,
     "likes": 17,
     "comments": 1,
     "published": "2026-10-24",
@@ -1801,7 +1801,7 @@
    {
     "id": "lqngHl2t2cU",
     "title": "The $1,000,000 Jar Riddle Almost Everyone Gets Wrong #shorts",
-    "views": 78,
+    "views": 79,
     "likes": 1,
     "comments": 0,
     "published": "2026-12-09",
@@ -2291,7 +2291,7 @@
    {
     "id": "7717809999048674582",
     "title": "A $5,000,000 vault, a boat ladder and a rising tide. 10 rungs, 3 underwater, the sea rises 50 cm an hour. How many rungs are underwater after 2 hours? Most people say 7. #riddle #brainteaser #puzzle #logicpuzzle #brainheist  Music: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0",
-    "views": 565,
+    "views": 569,
     "likes": 6,
     "comments": 0,
     "published": "2026-12-10",
@@ -4677,7 +4677,7 @@
    {
     "id": "TCNS-ZgomZw",
     "title": "The printer that said no",
-    "views": 3,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-11",
@@ -6209,9 +6209,19 @@
   ],
   "Curio": [
    {
+    "id": "1XdtLzZebLg",
+    "title": "Tristan da Cunha from space · ORBIT #033",
+    "views": 466,
+    "likes": 11,
+    "comments": 1,
+    "published": "2026-12-11",
+    "link": "https://www.youtube.com/watch?v=1XdtLzZebLg",
+    "platform": "youtube"
+   },
+   {
     "id": "8p0NnDQd9r0",
     "title": "Kerguelen Islands from space · ORBIT #032",
-    "views": 1024,
+    "views": 1027,
     "likes": 16,
     "comments": 1,
     "published": "2026-12-10",
@@ -6221,7 +6231,7 @@
    {
     "id": "a6x2jVD1eEg",
     "title": "Diego Garcia from space · ORBIT #031",
-    "views": 1106,
+    "views": 1107,
     "likes": 13,
     "comments": 0,
     "published": "2026-12-09",
@@ -6311,7 +6321,7 @@
    {
     "id": "TK32iGUuZgI",
     "title": "Uluru from space · ORBIT #022",
-    "views": 1338,
+    "views": 1339,
     "likes": 16,
     "comments": 0,
     "published": "2026-11-30",
@@ -6331,7 +6341,7 @@
    {
     "id": "Mn8dJxKOBsI",
     "title": "Meteor Crater from space · ORBIT #020",
-    "views": 4324,
+    "views": 4327,
     "likes": 44,
     "comments": 1,
     "published": "2026-11-28",
@@ -6401,7 +6411,7 @@
    {
     "id": "TfFnTz7kTHI",
     "title": "Palm Jumeirah from space · ORBIT #013",
-    "views": 1282,
+    "views": 1284,
     "likes": 4,
     "comments": 0,
     "published": "2026-11-21",
@@ -6529,9 +6539,19 @@
     "platform": "youtube"
    },
    {
+    "id": "18451034077183710",
+    "title": "This island is only eleven kilometres across yet holds the w",
+    "views": 155,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-12-11",
+    "link": "https://www.instagram.com/reel/DgzXE2oCMYN/",
+    "platform": "instagram"
+   },
+   {
     "id": "17995139240864351",
     "title": "These islands are among the most isolated places on Earth. T",
-    "views": 241,
+    "views": 242,
     "likes": 1,
     "comments": 0,
     "published": "2026-12-10",
