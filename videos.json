@@ -1,5 +1,5 @@
 {
- "gen_at": "2026-12-12T07:56:13Z",
+ "gen_at": "2026-12-12T11:47:14Z",
  "factories": {
   "MindBlownDaily": [
    {
@@ -805,7 +805,7 @@
    {
     "id": "17990723196084884",
     "title": "A rip current is dragging you out to sea. Your first move de",
-    "views": 1945,
+    "views": 1948,
     "likes": 9,
     "comments": 0,
     "published": "2026-11-18",
@@ -4677,7 +4677,7 @@
    {
     "id": "mBFuMUApM8o",
     "title": "The album with no price tag",
-    "views": 31,
+    "views": 76,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-12",
@@ -6219,10 +6219,20 @@
   ],
   "Curio": [
    {
+    "id": "yDl_T2QXG70",
+    "title": "Bouvet Island from space · ORBIT #034",
+    "views": 331,
+    "likes": 8,
+    "comments": 0,
+    "published": "2026-12-12",
+    "link": "https://www.youtube.com/watch?v=yDl_T2QXG70",
+    "platform": "youtube"
+   },
+   {
     "id": "1XdtLzZebLg",
     "title": "Tristan da Cunha from space · ORBIT #033",
-    "views": 1296,
-    "likes": 16,
+    "views": 1328,
+    "likes": 17,
     "comments": 1,
     "published": "2026-12-11",
     "link": "https://www.youtube.com/watch?v=1XdtLzZebLg",
@@ -6231,7 +6241,7 @@
    {
     "id": "8p0NnDQd9r0",
     "title": "Kerguelen Islands from space · ORBIT #032",
-    "views": 1029,
+    "views": 1030,
     "likes": 16,
     "comments": 1,
     "published": "2026-12-10",
@@ -6241,7 +6251,7 @@
    {
     "id": "a6x2jVD1eEg",
     "title": "Diego Garcia from space · ORBIT #031",
-    "views": 1110,
+    "views": 1111,
     "likes": 13,
     "comments": 0,
     "published": "2026-12-09",
@@ -6351,7 +6361,7 @@
    {
     "id": "Mn8dJxKOBsI",
     "title": "Meteor Crater from space · ORBIT #020",
-    "views": 4338,
+    "views": 4340,
     "likes": 44,
     "comments": 1,
     "published": "2026-11-28",
@@ -6451,7 +6461,7 @@
    {
     "id": "u0ns59oE1fs",
     "title": "North Sentinel Island from space · ORBIT #010",
-    "views": 1432,
+    "views": 1434,
     "likes": 38,
     "comments": 0,
     "published": "2026-11-13",
@@ -6549,9 +6559,19 @@
     "platform": "youtube"
    },
    {
+    "id": "18157137142543252",
+    "title": "This island is the world's most remote landmass. Bouvet Isla",
+    "views": 434,
+    "likes": 3,
+    "comments": 0,
+    "published": "2026-12-12",
+    "link": "https://www.instagram.com/reel/Dg17vAzunTH/",
+    "platform": "instagram"
+   },
+   {
     "id": "18451034077183710",
     "title": "This island is only eleven kilometres across yet holds the w",
-    "views": 174,
+    "views": 175,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-11",
