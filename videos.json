@@ -1,5 +1,5 @@
 {
- "gen_at": "2026-12-11T11:28:33Z",
+ "gen_at": "2026-12-12T03:00:53Z",
  "factories": {
   "MindBlownDaily": [
    {
@@ -805,7 +805,7 @@
    {
     "id": "17990723196084884",
     "title": "A rip current is dragging you out to sea. Your first move de",
-    "views": 1942,
+    "views": 1944,
     "likes": 9,
     "comments": 0,
     "published": "2026-11-18",
@@ -1377,7 +1377,7 @@
    {
     "id": "hpm4_23cYSM",
     "title": "Suddenly Rich · Part 2: The Suit #shorts",
-    "views": 406,
+    "views": 407,
     "likes": 17,
     "comments": 1,
     "published": "2026-10-24",
@@ -1789,9 +1789,19 @@
   ],
   "BrainHeist": [
    {
+    "id": "SZU2Eovnwk0",
+    "title": "Three Pills, One Hour #shorts",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-12-11",
+    "link": "https://www.youtube.com/watch?v=SZU2Eovnwk0",
+    "platform": "youtube"
+   },
+   {
     "id": "JcRi3X-z9dU",
     "title": "The Ladder the Sea Can't Climb #shorts",
-    "views": 8,
+    "views": 13,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-10",
@@ -2279,19 +2289,9 @@
     "platform": "youtube"
    },
    {
-    "id": "NZQzim3fOaY",
-    "title": "The Last Marble Wins $700,000 #shorts",
-    "views": 15,
-    "likes": 1,
-    "comments": 0,
-    "published": "2026-09-10",
-    "link": "https://www.youtube.com/watch?v=NZQzim3fOaY",
-    "platform": "youtube"
-   },
-   {
     "id": "7717809999048674582",
     "title": "A $5,000,000 vault, a boat ladder and a rising tide. 10 rungs, 3 underwater, the sea rises 50 cm an hour. How many rungs are underwater after 2 hours? Most people say 7. #riddle #brainteaser #puzzle #logicpuzzle #brainheist  Music: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0",
-    "views": 569,
+    "views": 575,
     "likes": 6,
     "comments": 0,
     "published": "2026-12-10",
@@ -2441,7 +2441,7 @@
    {
     "id": "7705909949620047126",
     "title": "Seven bridges, four pieces of land, and a king offering $1,000,000 for one walk that crosses every bridge exactly once. Thousands tried and got stuck. Can you see why before taking a single step? #riddle #brainteaser #puzzle #logicpuzzle #brainheist  Music: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0",
-    "views": 973,
+    "views": 974,
     "likes": 9,
     "comments": 2,
     "published": "2026-11-08",
@@ -3703,7 +3703,7 @@
    {
     "id": "9c5K6i1QWVQ",
     "title": "Does Well‑Done Steak Lose Protein? #shorts",
-    "views": 214,
+    "views": 215,
     "likes": 3,
     "comments": 0,
     "published": "2026-09-05",
@@ -3773,8 +3773,8 @@
    {
     "id": "01IeSkQDc2s",
     "title": "Sardines in a Can: Safe or Risky for Mercury? #shorts",
-    "views": 78,
-    "likes": 0,
+    "views": 79,
+    "likes": 1,
     "comments": 0,
     "published": "2026-09-01",
     "link": "https://www.youtube.com/watch?v=01IeSkQDc2s",
@@ -3943,7 +3943,7 @@
    {
     "id": "6nyEk4jqoco",
     "title": "Can Drinking Onion Water Boost Your Health? #shorts",
-    "views": 91,
+    "views": 92,
     "likes": 1,
     "comments": 0,
     "published": "2026-08-24",
@@ -4125,7 +4125,7 @@
    {
     "id": "H81NEM52SUI",
     "title": "Ice Cave of Austria #shorts",
-    "views": 206,
+    "views": 207,
     "likes": 1,
     "comments": 0,
     "published": "2026-09-12",
@@ -4335,7 +4335,7 @@
    {
     "id": "JemVqblJphs",
     "title": "Why Mono Lake’s Towering Tufas Defy Time #shorts",
-    "views": 90,
+    "views": 91,
     "likes": 0,
     "comments": 0,
     "published": "2026-09-05",
@@ -4677,7 +4677,7 @@
    {
     "id": "TCNS-ZgomZw",
     "title": "The printer that said no",
-    "views": 7,
+    "views": 18,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-11",
@@ -6211,8 +6211,8 @@
    {
     "id": "1XdtLzZebLg",
     "title": "Tristan da Cunha from space · ORBIT #033",
-    "views": 466,
-    "likes": 11,
+    "views": 1276,
+    "likes": 16,
     "comments": 1,
     "published": "2026-12-11",
     "link": "https://www.youtube.com/watch?v=1XdtLzZebLg",
@@ -6221,7 +6221,7 @@
    {
     "id": "8p0NnDQd9r0",
     "title": "Kerguelen Islands from space · ORBIT #032",
-    "views": 1027,
+    "views": 1029,
     "likes": 16,
     "comments": 1,
     "published": "2026-12-10",
@@ -6231,7 +6231,7 @@
    {
     "id": "a6x2jVD1eEg",
     "title": "Diego Garcia from space · ORBIT #031",
-    "views": 1107,
+    "views": 1110,
     "likes": 13,
     "comments": 0,
     "published": "2026-12-09",
@@ -6261,7 +6261,7 @@
    {
     "id": "dqzurc0uNPU",
     "title": "Zhangjiajie National Forest Park from space · ORBIT #028",
-    "views": 1042,
+    "views": 1043,
     "likes": 10,
     "comments": 0,
     "published": "2026-12-06",
@@ -6341,7 +6341,7 @@
    {
     "id": "Mn8dJxKOBsI",
     "title": "Meteor Crater from space · ORBIT #020",
-    "views": 4327,
+    "views": 4334,
     "likes": 44,
     "comments": 1,
     "published": "2026-11-28",
@@ -6381,7 +6381,7 @@
    {
     "id": "h06XaDQyBSA",
     "title": "Great Salt Lake from space · ORBIT #016",
-    "views": 1497,
+    "views": 1498,
     "likes": 23,
     "comments": 0,
     "published": "2026-11-24",
@@ -6401,7 +6401,7 @@
    {
     "id": "cI_gd3U1pis",
     "title": "Mir Mine from space · ORBIT #014",
-    "views": 1540,
+    "views": 1541,
     "likes": 17,
     "comments": 0,
     "published": "2026-11-22",
@@ -6461,7 +6461,7 @@
    {
     "id": "ZL5z5ujPlK0",
     "title": "Dallol from space · ORBIT #008",
-    "views": 1083,
+    "views": 1085,
     "likes": 26,
     "comments": 0,
     "published": "2026-11-11",
@@ -6521,7 +6521,7 @@
    {
     "id": "swceKGBOubo",
     "title": "Vredefort Dome from space · ORBIT #002",
-    "views": 1409,
+    "views": 1410,
     "likes": 15,
     "comments": 0,
     "published": "2026-11-05",
@@ -6531,7 +6531,7 @@
    {
     "id": "LnBkDYg2GLY",
     "title": "Great Blue Hole from space · ORBIT #001",
-    "views": 2406,
+    "views": 2407,
     "likes": 47,
     "comments": 1,
     "published": "2026-11-02",
@@ -6541,7 +6541,7 @@
    {
     "id": "18451034077183710",
     "title": "This island is only eleven kilometres across yet holds the w",
-    "views": 155,
+    "views": 173,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-11",
@@ -6551,7 +6551,7 @@
    {
     "id": "17995139240864351",
     "title": "These islands are among the most isolated places on Earth. T",
-    "views": 242,
+    "views": 243,
     "likes": 1,
     "comments": 0,
     "published": "2026-12-10",
@@ -7375,7 +7375,7 @@
    {
     "id": "9PQ_R_WGiNo",
     "title": "18 Money Hacks That Sound Too Good To Be Legal",
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "published": "2026-09-12",
