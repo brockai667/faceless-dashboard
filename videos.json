@@ -1,5 +1,5 @@
 {
- "gen_at": "2026-12-13T06:09:41Z",
+ "gen_at": "2026-12-13T09:31:09Z",
  "factories": {
   "MindBlownDaily": [
    {
@@ -1801,7 +1801,7 @@
    {
     "id": "SZU2Eovnwk0",
     "title": "Three Pills, One Hour #shorts",
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-11",
@@ -1831,7 +1831,7 @@
    {
     "id": "rc7318Dz2bs",
     "title": "The Bell Riddle Everyone Gets Wrong - $2,000,000 Chest #shorts",
-    "views": 8,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-08",
@@ -2291,7 +2291,7 @@
    {
     "id": "7718519695049067798",
     "title": "A $1,000,000 cube of cash rides on one answer: a $400 item and two 50% off coupons stacked together. What do you pay? Most people say nothing. #riddle #brainteaser #puzzle #logicpuzzle #brainheist  Music: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0",
-    "views": 659,
+    "views": 660,
     "likes": 7,
     "comments": 2,
     "published": "2026-12-12",
@@ -3995,7 +3995,7 @@
    {
     "id": "xClkmJ7Ibjs",
     "title": "Kjeragbolten Hanging Rock #shorts",
-    "views": 515,
+    "views": 517,
     "likes": 3,
     "comments": 0,
     "published": "2026-09-16",
@@ -4674,6 +4674,16 @@
    }
   ],
   "NextByte": [
+   {
+    "id": "YAajEghTBjI",
+    "title": "The room price before the fees",
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-12-13",
+    "link": "https://www.youtube.com/watch?v=YAajEghTBjI",
+    "platform": "youtube"
+   },
    {
     "id": "mBFuMUApM8o",
     "title": "The album with no price tag",
@@ -6219,9 +6229,19 @@
   ],
   "Curio": [
    {
+    "id": "3wljut6zu1g",
+    "title": "Easter Island from space · ORBIT #035",
+    "views": 79,
+    "likes": 2,
+    "comments": 0,
+    "published": "2026-12-13",
+    "link": "https://www.youtube.com/watch?v=3wljut6zu1g",
+    "platform": "youtube"
+   },
+   {
     "id": "yDl_T2QXG70",
     "title": "Bouvet Island from space · ORBIT #034",
-    "views": 957,
+    "views": 967,
     "likes": 16,
     "comments": 0,
     "published": "2026-12-12",
@@ -6231,7 +6251,7 @@
    {
     "id": "1XdtLzZebLg",
     "title": "Tristan da Cunha from space · ORBIT #033",
-    "views": 1386,
+    "views": 1387,
     "likes": 17,
     "comments": 1,
     "published": "2026-12-11",
@@ -6559,10 +6579,20 @@
     "platform": "youtube"
    },
    {
+    "id": "18111777899216842",
+    "title": "This island holds almost one thousand giant stone heads. Eas",
+    "views": 55,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-12-13",
+    "link": "https://www.instagram.com/reel/Dg4gkDEMGze/",
+    "platform": "instagram"
+   },
+   {
     "id": "18157137142543252",
     "title": "This island is the world's most remote landmass. Bouvet Isla",
-    "views": 873,
-    "likes": 3,
+    "views": 1101,
+    "likes": 5,
     "comments": 0,
     "published": "2026-12-12",
     "link": "https://www.instagram.com/reel/Dg17vAzunTH/",
