@@ -1,5 +1,5 @@
 {
- "gen_at": "2026-12-13T09:31:09Z",
+ "gen_at": "2026-12-14T01:32:20Z",
  "factories": {
   "MindBlownDaily": [
    {
@@ -25,7 +25,7 @@
    {
     "id": "XeADvpM7lTw",
     "title": "Earthquake At Home #shorts",
-    "views": 1050,
+    "views": 1051,
     "likes": 7,
     "comments": 0,
     "published": "2026-11-29",
@@ -96,7 +96,7 @@
     "id": "bUjobjE2qZQ",
     "title": "Night In Antarctica #shorts",
     "views": 934,
-    "likes": 19,
+    "likes": 18,
     "comments": 0,
     "published": "2026-11-19",
     "link": "https://www.youtube.com/watch?v=bUjobjE2qZQ",
@@ -365,7 +365,7 @@
    {
     "id": "qxRukLYIGIQ",
     "title": "Swap Soda for Tea: Body Changes #shorts",
-    "views": 69,
+    "views": 73,
     "likes": 1,
     "comments": 0,
     "published": "2026-10-22",
@@ -775,7 +775,7 @@
    {
     "id": "18113499329239387",
     "title": "Hold your breath with me for ten seconds. That burn is not w",
-    "views": 2304,
+    "views": 2305,
     "likes": 20,
     "comments": 0,
     "published": "2026-11-21",
@@ -1297,7 +1297,7 @@
    {
     "id": "hZnj3X9d4kY",
     "title": "Suddenly Rich S2 · Part 2: Two A.M. #shorts",
-    "views": 34,
+    "views": 35,
     "likes": 2,
     "comments": 0,
     "published": "2026-11-07",
@@ -1348,7 +1348,7 @@
     "id": "nGObtGPRlRA",
     "title": "Suddenly Rich · Part 5: The State #shorts",
     "views": 131,
-    "likes": 6,
+    "likes": 5,
     "comments": 2,
     "published": "2026-10-27",
     "link": "https://www.youtube.com/watch?v=nGObtGPRlRA",
@@ -1377,7 +1377,7 @@
    {
     "id": "hpm4_23cYSM",
     "title": "Suddenly Rich · Part 2: The Suit #shorts",
-    "views": 412,
+    "views": 413,
     "likes": 17,
     "comments": 1,
     "published": "2026-10-24",
@@ -1788,6 +1788,16 @@
    }
   ],
   "BrainHeist": [
+   {
+    "id": "ImWsI2RgAQo",
+    "title": "The $500,000 Doubling Riddle #shorts",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-12-13",
+    "link": "https://www.youtube.com/watch?v=ImWsI2RgAQo",
+    "platform": "youtube"
+   },
    {
     "id": "Vc3P5kBUzIA",
     "title": "The Coupon Stack Trap #shorts",
@@ -2279,19 +2289,9 @@
     "platform": "youtube"
    },
    {
-    "id": "reMgIeF5Z6U",
-    "title": "The Chain That Pays Itself #shorts",
-    "views": 770,
-    "likes": 8,
-    "comments": 0,
-    "published": "2026-09-12",
-    "link": "https://www.youtube.com/watch?v=reMgIeF5Z6U",
-    "platform": "youtube"
-   },
-   {
     "id": "7718519695049067798",
     "title": "A $1,000,000 cube of cash rides on one answer: a $400 item and two 50% off coupons stacked together. What do you pay? Most people say nothing. #riddle #brainteaser #puzzle #logicpuzzle #brainheist  Music: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0",
-    "views": 660,
+    "views": 663,
     "likes": 7,
     "comments": 2,
     "published": "2026-12-12",
@@ -2391,7 +2391,7 @@
    {
     "id": "7709055513752915222",
     "title": "101 - 102 = 1 is wrong. Move exactly ONE digit to make it true and win $1,000,000 in diamonds. Can you see it? #riddle #brainteaser #puzzle #logicpuzzle #brainheist  Music: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0",
-    "views": 716,
+    "views": 717,
     "likes": 7,
     "comments": 0,
     "published": "2026-11-17",
@@ -2481,7 +2481,7 @@
    {
     "id": "7704689164092230934",
     "title": "Pick any number from 1 to 31, point at the cards that hold it, and I name it in 3 seconds. Can you crack the trick before the vault slams shut? #riddle #brainteaser #puzzle #logicpuzzle #brainheist  Music: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0",
-    "views": 780,
+    "views": 781,
     "likes": 7,
     "comments": 1,
     "published": "2026-11-05",
@@ -3503,7 +3503,7 @@
    {
     "id": "uU8Vijd3C3E",
     "title": "Butternut Squash Fruit Myth #shorts",
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "published": "2026-09-15",
@@ -3543,7 +3543,7 @@
    {
     "id": "Sqh-Ru-8juM",
     "title": "Boost Morning Energy with Simple Hacks #shorts",
-    "views": 129,
+    "views": 130,
     "likes": 0,
     "comments": 0,
     "published": "2026-09-13",
@@ -3633,7 +3633,7 @@
    {
     "id": "JYLdZHC2iDc",
     "title": "Greek Yogurt Fat Content Explained #shorts",
-    "views": 487,
+    "views": 488,
     "likes": 2,
     "comments": 1,
     "published": "2026-09-08",
@@ -3823,7 +3823,7 @@
    {
     "id": "e8K1IsQQC-Y",
     "title": "Apple Cider Vinegar: Fat‑Melting Myth? #shorts",
-    "views": 173,
+    "views": 174,
     "likes": 0,
     "comments": 0,
     "published": "2026-08-30",
@@ -4465,7 +4465,7 @@
    {
     "id": "d3gyRA5M2Sc",
     "title": "Red Sand Dunes of Mui Ne Glow at Sunset #shorts",
-    "views": 30,
+    "views": 31,
     "likes": 0,
     "comments": 0,
     "published": "2026-08-31",
@@ -4677,7 +4677,7 @@
    {
     "id": "YAajEghTBjI",
     "title": "The room price before the fees",
-    "views": 1,
+    "views": 16,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-13",
@@ -4687,7 +4687,7 @@
    {
     "id": "mBFuMUApM8o",
     "title": "The album with no price tag",
-    "views": 162,
+    "views": 161,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-12",
@@ -4767,7 +4767,7 @@
    {
     "id": "Jn0uE0UaWG0",
     "title": "The razor that sold the blades",
-    "views": 18,
+    "views": 19,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-03",
@@ -6231,8 +6231,8 @@
    {
     "id": "3wljut6zu1g",
     "title": "Easter Island from space · ORBIT #035",
-    "views": 79,
-    "likes": 2,
+    "views": 1106,
+    "likes": 15,
     "comments": 0,
     "published": "2026-12-13",
     "link": "https://www.youtube.com/watch?v=3wljut6zu1g",
@@ -6241,7 +6241,7 @@
    {
     "id": "yDl_T2QXG70",
     "title": "Bouvet Island from space · ORBIT #034",
-    "views": 967,
+    "views": 977,
     "likes": 16,
     "comments": 0,
     "published": "2026-12-12",
@@ -6251,7 +6251,7 @@
    {
     "id": "1XdtLzZebLg",
     "title": "Tristan da Cunha from space · ORBIT #033",
-    "views": 1387,
+    "views": 1396,
     "likes": 17,
     "comments": 1,
     "published": "2026-12-11",
@@ -6261,7 +6261,7 @@
    {
     "id": "8p0NnDQd9r0",
     "title": "Kerguelen Islands from space · ORBIT #032",
-    "views": 1040,
+    "views": 1048,
     "likes": 16,
     "comments": 1,
     "published": "2026-12-10",
@@ -6281,7 +6281,7 @@
    {
     "id": "Iiz41IWO1ig",
     "title": "The World from space · ORBIT #030",
-    "views": 1081,
+    "views": 1083,
     "likes": 7,
     "comments": 0,
     "published": "2026-12-08",
@@ -6291,7 +6291,7 @@
    {
     "id": "aQ8IKk9Vudk",
     "title": "Uffington White Horse from space · ORBIT #029",
-    "views": 1101,
+    "views": 1102,
     "likes": 12,
     "comments": 0,
     "published": "2026-12-07",
@@ -6371,7 +6371,7 @@
    {
     "id": "A0IQAfisnnQ",
     "title": "Bingham Canyon Mine from space · ORBIT #021",
-    "views": 1295,
+    "views": 1296,
     "likes": 7,
     "comments": 0,
     "published": "2026-11-29",
@@ -6381,7 +6381,7 @@
    {
     "id": "Mn8dJxKOBsI",
     "title": "Meteor Crater from space · ORBIT #020",
-    "views": 4342,
+    "views": 4349,
     "likes": 44,
     "comments": 1,
     "published": "2026-11-28",
@@ -6451,7 +6451,7 @@
    {
     "id": "TfFnTz7kTHI",
     "title": "Palm Jumeirah from space · ORBIT #013",
-    "views": 1285,
+    "views": 1286,
     "likes": 4,
     "comments": 0,
     "published": "2026-11-21",
@@ -6581,7 +6581,7 @@
    {
     "id": "18111777899216842",
     "title": "This island holds almost one thousand giant stone heads. Eas",
-    "views": 55,
+    "views": 252,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-13",
@@ -6591,7 +6591,7 @@
    {
     "id": "18157137142543252",
     "title": "This island is the world's most remote landmass. Bouvet Isla",
-    "views": 1101,
+    "views": 1105,
     "likes": 5,
     "comments": 0,
     "published": "2026-12-12",
