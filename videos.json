@@ -1,5 +1,5 @@
 {
- "gen_at": "2026-12-15T15:58:46Z",
+ "gen_at": "2026-12-16T04:39:21Z",
  "factories": {
   "MindBlownDaily": [
    {
@@ -705,7 +705,7 @@
    {
     "id": "18128461081937173",
     "title": "Your boat is gone and you're alone in a life raft. One sailo",
-    "views": 179,
+    "views": 180,
     "likes": 2,
     "comments": 0,
     "published": "2026-12-01",
@@ -725,7 +725,7 @@
    {
     "id": "17969259585078569",
     "title": "Earthquake at home: run for the doorway or get under the tab",
-    "views": 1193,
+    "views": 1194,
     "likes": 9,
     "comments": 0,
     "published": "2026-11-29",
@@ -755,7 +755,7 @@
    {
     "id": "17927506137263272",
     "title": "Pull nine G in a fighter jet and your sight shuts down in st",
-    "views": 2184,
+    "views": 2185,
     "likes": 31,
     "comments": 0,
     "published": "2026-11-26",
@@ -1789,6 +1789,16 @@
   ],
   "BrainHeist": [
    {
+    "id": "Di1h5qG6bQY",
+    "title": "The $1,000,000 Melting Ice Riddle #shorts",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-12-15",
+    "link": "https://www.youtube.com/watch?v=Di1h5qG6bQY",
+    "platform": "youtube"
+   },
+   {
     "id": "86NnzgWCXgY",
     "title": "The $2,000,000 Anchor Riddle #shorts",
     "views": 0,
@@ -2061,7 +2071,7 @@
    {
     "id": "LQaqTG-pasY",
     "title": "The Golden Cube's Clean Heart #shorts",
-    "views": 14,
+    "views": 15,
     "likes": 0,
     "comments": 0,
     "published": "2026-11-17",
@@ -2279,14 +2289,14 @@
     "platform": "youtube"
    },
    {
-    "id": "AusU7n5wCMM",
-    "title": "The Chameleons That Never Match #shorts",
-    "views": 3,
+    "id": "7719670989876956438",
+    "title": "You throw a heavy iron anchor out of a boat. Does the pool rise or fall? Almost everyone says rise. The real answer is the opposite. #riddle #brainteaser #puzzle #logicpuzzle #brainheist  Music: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "views": 199,
     "likes": 1,
     "comments": 0,
-    "published": "2026-09-15",
-    "link": "https://www.youtube.com/watch?v=AusU7n5wCMM",
-    "platform": "youtube"
+    "published": "2026-12-15",
+    "link": "https://www.tiktok.com/@disciplinedaily667/video/7719670989876956438",
+    "platform": "tiktok"
    },
    {
     "id": "7719290672875916566",
@@ -2476,16 +2486,6 @@
     "comments": 2,
     "published": "2026-11-07",
     "link": "https://www.tiktok.com/@disciplinedaily667/video/7705385819313327382",
-    "platform": "tiktok"
-   },
-   {
-    "id": "7705089471036869910",
-    "title": "Two corners are cut off a chessboard. Can 31 dominoes cover the 62 squares left? $500,000 in gold says you have one answer. #riddle #brainteaser #puzzle #logicpuzzle #brainheist  Music: Sneaky Snitch - Kevin MacLeod (incompetech.com), CC BY 4.0",
-    "views": 494,
-    "likes": 11,
-    "comments": 0,
-    "published": "2026-11-06",
-    "link": "https://www.tiktok.com/@disciplinedaily667/video/7705089471036869910",
     "platform": "tiktok"
    },
    {
@@ -4135,7 +4135,7 @@
    {
     "id": "sGsXc0dn__c",
     "title": "Hidden Turquoise Oasis in the Sahara #shorts",
-    "views": 343,
+    "views": 345,
     "likes": 3,
     "comments": 0,
     "published": "2026-09-11",
@@ -4175,7 +4175,7 @@
    {
     "id": "63yHanjb9sU",
     "title": "Glowing Lake in Mongolia #shorts",
-    "views": 91,
+    "views": 92,
     "likes": 0,
     "comments": 0,
     "published": "2026-09-10",
@@ -4677,7 +4677,7 @@
    {
     "id": "mbk0TnYN9iA",
     "title": "Why brands build one showpiece car",
-    "views": 65,
+    "views": 69,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-14",
@@ -6241,7 +6241,7 @@
    {
     "id": "oOATPMJFqWI",
     "title": "Snake Island from space · ORBIT #037",
-    "views": 1052,
+    "views": 1128,
     "likes": 11,
     "comments": 0,
     "published": "2026-12-15",
@@ -6251,7 +6251,7 @@
    {
     "id": "_xu0IkgXCOc",
     "title": "Clipperton Island from space · ORBIT #036",
-    "views": 937,
+    "views": 938,
     "likes": 13,
     "comments": 0,
     "published": "2026-12-14",
@@ -6271,7 +6271,7 @@
    {
     "id": "yDl_T2QXG70",
     "title": "Bouvet Island from space · ORBIT #034",
-    "views": 1025,
+    "views": 1024,
     "likes": 17,
     "comments": 0,
     "published": "2026-12-12",
@@ -6281,7 +6281,7 @@
    {
     "id": "1XdtLzZebLg",
     "title": "Tristan da Cunha from space · ORBIT #033",
-    "views": 1404,
+    "views": 1405,
     "likes": 17,
     "comments": 1,
     "published": "2026-12-11",
@@ -6291,7 +6291,7 @@
    {
     "id": "8p0NnDQd9r0",
     "title": "Kerguelen Islands from space · ORBIT #032",
-    "views": 1049,
+    "views": 1052,
     "likes": 16,
     "comments": 1,
     "published": "2026-12-10",
@@ -6301,7 +6301,7 @@
    {
     "id": "a6x2jVD1eEg",
     "title": "Diego Garcia from space · ORBIT #031",
-    "views": 1112,
+    "views": 1113,
     "likes": 13,
     "comments": 0,
     "published": "2026-12-09",
@@ -6351,7 +6351,7 @@
    {
     "id": "eeL-Ihz0h6A",
     "title": "Mount Roraima from space · ORBIT #026",
-    "views": 1058,
+    "views": 1059,
     "likes": 12,
     "comments": 1,
     "published": "2026-12-04",
@@ -6401,7 +6401,7 @@
    {
     "id": "A0IQAfisnnQ",
     "title": "Bingham Canyon Mine from space · ORBIT #021",
-    "views": 1296,
+    "views": 1299,
     "likes": 7,
     "comments": 0,
     "published": "2026-11-29",
@@ -6411,7 +6411,7 @@
    {
     "id": "Mn8dJxKOBsI",
     "title": "Meteor Crater from space · ORBIT #020",
-    "views": 4358,
+    "views": 4359,
     "likes": 44,
     "comments": 1,
     "published": "2026-11-28",
@@ -6491,7 +6491,7 @@
    {
     "id": "s0NQc2OCiA8",
     "title": "Grand Prismatic Spring from space · ORBIT #012",
-    "views": 1192,
+    "views": 1193,
     "likes": 8,
     "comments": 0,
     "published": "2026-11-20",
@@ -6521,7 +6521,7 @@
    {
     "id": "FBXi-g4vNoc",
     "title": "Socotra from space · ORBIT #009",
-    "views": 1188,
+    "views": 1189,
     "likes": 24,
     "comments": 0,
     "published": "2026-11-12",
@@ -6601,8 +6601,8 @@
    {
     "id": "LnBkDYg2GLY",
     "title": "Great Blue Hole from space · ORBIT #001",
-    "views": 2408,
-    "likes": 47,
+    "views": 2409,
+    "likes": 48,
     "comments": 1,
     "published": "2026-11-02",
     "link": "https://www.youtube.com/watch?v=LnBkDYg2GLY",
@@ -6611,7 +6611,7 @@
    {
     "id": "18167244199451998",
     "title": "This island is only seven hundred meters long, yet it sparke",
-    "views": 166,
+    "views": 173,
     "likes": 1,
     "comments": 0,
     "published": "2026-12-15",
