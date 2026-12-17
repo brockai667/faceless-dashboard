@@ -8951,7 +8951,7 @@
       }
     },
     "2026-12-12": {
-      "views": 1235,
+      "views": 1234,
       "subs": -1,
       "fac": {
         "UnexplainedDaily": {
@@ -8967,11 +8967,11 @@
           "s": 0
         },
         "Curio": {
-          "v": 1072,
+          "v": 1071,
           "s": -1
         },
         "NextByte": {
-          "v": 133,
+          "v": 132,
           "s": 0
         },
         "coldcasedaily667": {
@@ -8991,7 +8991,7 @@
           "s": 0
         },
         "HiddenEarth667": {
-          "v": 9,
+          "v": 10,
           "s": 0
         },
         "MindBlownDaily": {
@@ -9049,7 +9049,57 @@
           "s": 0
         }
       }
+    },
+    "2026-12-14": {
+      "views": 1040,
+      "subs": 1,
+      "fac": {
+        "UnexplainedDaily": {
+          "v": 0,
+          "s": 0
+        },
+        "DisciplineDaily": {
+          "v": 8,
+          "s": 0
+        },
+        "Entropy": {
+          "v": 0,
+          "s": 0
+        },
+        "Curio": {
+          "v": 964,
+          "s": 1
+        },
+        "NextByte": {
+          "v": 59,
+          "s": 0
+        },
+        "coldcasedaily667": {
+          "v": 1,
+          "s": 0
+        },
+        "WealthMindset": {
+          "v": 2,
+          "s": 0
+        },
+        "Lumora Music": {
+          "v": 0,
+          "s": 0
+        },
+        "VitalityDaily": {
+          "v": 0,
+          "s": 0
+        },
+        "HiddenEarth667": {
+          "v": 4,
+          "s": 0
+        },
+        "MindBlownDaily": {
+          "v": 2,
+          "s": 0
+        }
+      }
     }
   },
-  "generated": "2026-12-16T16:11:38.536969Z"
+  "generated": "2026-12-17T11:49:38.161797Z"
 }
