@@ -1,7 +1,17 @@
 {
- "gen_at": "2026-12-17T20:07:11Z",
+ "gen_at": "2026-12-18T01:18:58Z",
  "factories": {
   "MindBlownDaily": [
+   {
+    "id": "IOcRF0LmfH4",
+    "title": "Stung By A Jellyfish #shorts",
+    "views": 1199,
+    "likes": 19,
+    "comments": 0,
+    "published": "2026-12-17",
+    "link": "https://www.youtube.com/watch?v=IOcRF0LmfH4",
+    "platform": "youtube"
+   },
    {
     "id": "HmCa1bz9QSo",
     "title": "Alone In A Life Raft #shorts",
@@ -493,16 +503,6 @@
     "platform": "youtube"
    },
    {
-    "id": "a1Jne9Cp89M",
-    "title": "What afternoon naps do #shorts",
-    "views": 29,
-    "likes": 1,
-    "comments": 0,
-    "published": "2026-10-06",
-    "link": "https://www.youtube.com/watch?v=a1Jne9Cp89M",
-    "platform": "youtube"
-   },
-   {
     "id": "7714757874404166934",
     "title": "Your boat is gone and you're alone in a life raft. One sailor survived for a long time like this. Guess how many days. #survival #ocean #lostatsea #sailing #mindblown Not medical advice. Music: \"Echoes of Time\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
     "views": 714,
@@ -701,6 +701,16 @@
     "published": "2026-10-31",
     "link": "https://www.tiktok.com/@min.dblowndaily/video/7702898756634610966",
     "platform": "tiktok"
+   },
+   {
+    "id": "18423470704082844",
+    "title": "Stung by a jellyfish: pee on it or hot water? The famous tri",
+    "views": 1487,
+    "likes": 7,
+    "comments": 0,
+    "published": "2026-12-17",
+    "link": "https://www.instagram.com/reel/DhEGDO1ic6Q/",
+    "platform": "instagram"
    },
    {
     "id": "18128461081937173",
@@ -5047,6 +5057,16 @@
   ],
   "ColdCaseDaily": [
    {
+    "id": "fOwaGYwsBSU",
+    "title": "A Rock Pulled From a Shipwreck Was a Computer #shorts",
+    "views": 152,
+    "likes": 2,
+    "comments": 0,
+    "published": "2026-12-17",
+    "link": "https://www.youtube.com/watch?v=fOwaGYwsBSU",
+    "platform": "youtube"
+   },
+   {
     "id": "l0CcsC85wZ0",
     "title": "Mysterious lights over Wisconsin forest #shorts",
     "views": 82,
@@ -5537,16 +5557,6 @@
     "platform": "youtube"
    },
    {
-    "id": "0IiKDdNoevk",
-    "title": "The Mary Celeste #shorts",
-    "views": 72,
-    "likes": 1,
-    "comments": 0,
-    "published": "2026-09-30",
-    "link": "https://www.youtube.com/watch?v=0IiKDdNoevk",
-    "platform": "youtube"
-   },
-   {
     "id": "ZDGSCZ5YHbc",
     "title": "The D.B. Cooper Hijacking: America's Greatest Unsolved Heist",
     "views": 13,
@@ -5755,6 +5765,16 @@
     "published": "2026-10-26",
     "link": "https://www.tiktok.com/@coldcase_daily/video/7700930973633891616",
     "platform": "tiktok"
+   },
+   {
+    "id": "18445426861151105",
+    "title": "A corroded lump from a Greek shipwreck turned out to hold ge",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-12-17",
+    "link": "https://www.instagram.com/reel/DhEIxdnvlFr/",
+    "platform": "instagram"
    },
    {
     "id": "18120129050521609",
@@ -6261,7 +6281,7 @@
    {
     "id": "N2txIFMiY6U",
     "title": "Poveglia from space · ORBIT #038",
-    "views": 1032,
+    "views": 1051,
     "likes": 5,
     "comments": 0,
     "published": "2026-12-17",
@@ -6281,7 +6301,7 @@
    {
     "id": "_xu0IkgXCOc",
     "title": "Clipperton Island from space · ORBIT #036",
-    "views": 1011,
+    "views": 1009,
     "likes": 13,
     "comments": 0,
     "published": "2026-12-14",
@@ -6311,7 +6331,7 @@
    {
     "id": "1XdtLzZebLg",
     "title": "Tristan da Cunha from space · ORBIT #033",
-    "views": 1407,
+    "views": 1408,
     "likes": 17,
     "comments": 1,
     "published": "2026-12-11",
