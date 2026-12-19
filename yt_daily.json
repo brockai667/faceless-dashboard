@@ -9051,7 +9051,7 @@
       }
     },
     "2026-12-14": {
-      "views": 1040,
+      "views": 1035,
       "subs": 1,
       "fac": {
         "UnexplainedDaily": {
@@ -9067,7 +9067,7 @@
           "s": 0
         },
         "Curio": {
-          "v": 964,
+          "v": 959,
           "s": 1
         },
         "NextByte": {
@@ -9149,7 +9149,57 @@
           "s": 0
         }
       }
+    },
+    "2026-12-16": {
+      "views": 71,
+      "subs": 0,
+      "fac": {
+        "UnexplainedDaily": {
+          "v": 0,
+          "s": 0
+        },
+        "DisciplineDaily": {
+          "v": 4,
+          "s": 0
+        },
+        "Entropy": {
+          "v": 0,
+          "s": 0
+        },
+        "Curio": {
+          "v": 46,
+          "s": 0
+        },
+        "NextByte": {
+          "v": 19,
+          "s": 0
+        },
+        "coldcasedaily667": {
+          "v": 0,
+          "s": 0
+        },
+        "WealthMindset": {
+          "v": 0,
+          "s": 0
+        },
+        "Lumora Music": {
+          "v": 0,
+          "s": 0
+        },
+        "VitalityDaily": {
+          "v": 0,
+          "s": 0
+        },
+        "HiddenEarth667": {
+          "v": 1,
+          "s": 0
+        },
+        "MindBlownDaily": {
+          "v": 1,
+          "s": 0
+        }
+      }
     }
   },
-  "generated": "2026-12-18T11:30:13.840634Z"
+  "generated": "2026-12-19T10:54:59.976677Z"
 }
