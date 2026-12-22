@@ -1,12 +1,12 @@
 {
- "gen_at": "2026-12-22T17:22:47Z",
+ "gen_at": "2026-12-22T21:10:02Z",
  "factories": {
   "MindBlownDaily": [
    {
     "id": "-Bfey0qT740",
     "title": "Someone Just Collapsed #shorts",
-    "views": 1279,
-    "likes": 19,
+    "views": 1302,
+    "likes": 20,
     "comments": 0,
     "published": "2026-12-22",
     "link": "https://www.youtube.com/watch?v=-Bfey0qT740",
@@ -15,7 +15,7 @@
    {
     "id": "uQoE9RW1whQ",
     "title": "Lost In The Woods #shorts",
-    "views": 1074,
+    "views": 1070,
     "likes": 3,
     "comments": 1,
     "published": "2026-12-21",
@@ -95,7 +95,7 @@
    {
     "id": "eoHSU3f8C24",
     "title": "Pulling Nine G #shorts",
-    "views": 3,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "published": "2026-11-26",
@@ -525,7 +525,7 @@
    {
     "id": "7720950692852141314",
     "title": "Choking on Christmas dinner with nobody home? Call 911 if you can, then fist just above your belly button, bend over a chair and thrust inward and upward until it comes out. See a doctor afterwards. Find the spot now, don't push. #choking #firstaid #christmas #heimlich #mindblown Not medical advice. Music: \"Echoes of Time\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
-    "views": 894,
+    "views": 895,
     "likes": 57,
     "comments": 0,
     "published": "2026-12-19",
@@ -535,7 +535,7 @@
    {
     "id": "7720474335118429462",
     "title": "Your Christmas tree catches fire. How long until the whole room burns? Less than you think, and here is what to do. #christmas #firesafety #christmastree #survival #mindblown Not medical advice. Music: \"Lightless Dawn\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
-    "views": 1086,
+    "views": 1087,
     "likes": 14,
     "comments": 1,
     "published": "2026-12-18",
@@ -705,7 +705,7 @@
    {
     "id": "18063235649807737",
     "title": "Someone collapses next to you. Hands-only CPR is two steps: ",
-    "views": 1929,
+    "views": 1937,
     "likes": 20,
     "comments": 1,
     "published": "2026-12-22",
@@ -1055,7 +1055,7 @@
    {
     "id": "17953636089298115",
     "title": "Hotter than the sun, yet most people survive it: what a ligh",
-    "views": 983,
+    "views": 984,
     "likes": 6,
     "comments": 1,
     "published": "2026-10-30",
@@ -1849,6 +1849,16 @@
   ],
   "BrainHeist": [
    {
+    "id": "6ynljQLTepY",
+    "title": "The Star-Shaped Orchard #shorts",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-12-22",
+    "link": "https://www.youtube.com/watch?v=6ynljQLTepY",
+    "platform": "youtube"
+   },
+   {
     "id": "XoSMWe0hF6c",
     "title": "Six Glasses, One Touch #shorts",
     "views": 3,
@@ -2336,16 +2346,6 @@
     "comments": 0,
     "published": "2026-11-01",
     "link": "https://www.youtube.com/watch?v=JvforW0Fywg",
-    "platform": "youtube"
-   },
-   {
-    "id": "KG6BoVie52E",
-    "title": "Two Soldiers, Two Kids, One Boat #shorts",
-    "views": 91,
-    "likes": 3,
-    "comments": 0,
-    "published": "2026-09-25",
-    "link": "https://www.youtube.com/watch?v=KG6BoVie52E",
     "platform": "youtube"
    },
    {
@@ -4395,7 +4395,7 @@
    {
     "id": "JemVqblJphs",
     "title": "Why Mono Lake’s Towering Tufas Defy Time #shorts",
-    "views": 91,
+    "views": 92,
     "likes": 0,
     "comments": 0,
     "published": "2026-09-05",
@@ -5149,7 +5149,7 @@
    {
     "id": "4_5U1y1JLTI",
     "title": "A Composer's Secret Note That Nobody Can Read #shorts",
-    "views": 80,
+    "views": 88,
     "likes": 1,
     "comments": 0,
     "published": "2026-12-22",
@@ -5159,7 +5159,7 @@
    {
     "id": "i-YXxloMaDY",
     "title": "The Dead Sea Scroll That Lists Hidden Treasure #shorts",
-    "views": 153,
+    "views": 157,
     "likes": 1,
     "comments": 0,
     "published": "2026-12-21",
@@ -5599,7 +5599,7 @@
    {
     "id": "4H7B56G02EE",
     "title": "Shipton's Yeti Footprint #shorts",
-    "views": 38,
+    "views": 40,
     "likes": 0,
     "comments": 0,
     "published": "2026-10-09",
@@ -5859,7 +5859,7 @@
    {
     "id": "18105857405382230",
     "title": "In 1897 composer Edward Elgar sent a young woman a note of 8",
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-22",
@@ -6421,7 +6421,7 @@
    {
     "id": "hcxM56yHfZE",
     "title": "Santa Claus, Indiana from space · ORBIT #043",
-    "views": 571,
+    "views": 615,
     "likes": 5,
     "comments": 3,
     "published": "2026-12-22",
@@ -6431,7 +6431,7 @@
    {
     "id": "weyCqsStjQI",
     "title": "North Pole, Alaska from space · ORBIT #042",
-    "views": 1412,
+    "views": 1414,
     "likes": 9,
     "comments": 0,
     "published": "2026-12-21",
@@ -6461,8 +6461,8 @@
    {
     "id": "oOATPMJFqWI",
     "title": "Snake Island from space · ORBIT #037",
-    "views": 1174,
-    "likes": 11,
+    "views": 1175,
+    "likes": 12,
     "comments": 0,
     "published": "2026-12-15",
     "link": "https://www.youtube.com/watch?v=oOATPMJFqWI",
@@ -6511,7 +6511,7 @@
    {
     "id": "8p0NnDQd9r0",
     "title": "Kerguelen Islands from space · ORBIT #032",
-    "views": 1063,
+    "views": 1065,
     "likes": 16,
     "comments": 1,
     "published": "2026-12-10",
@@ -6831,7 +6831,7 @@
    {
     "id": "17916878337602391",
     "title": "This town has the world's only post office named Santa Claus",
-    "views": 126,
+    "views": 127,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-22",
