@@ -1,11 +1,21 @@
 {
- "gen_at": "2026-12-23T02:02:01Z",
+ "gen_at": "2026-12-23T17:00:28Z",
  "factories": {
   "MindBlownDaily": [
    {
+    "id": "XP1TiGlae_I",
+    "title": "One Breath Down #shorts",
+    "views": 506,
+    "likes": 8,
+    "comments": 0,
+    "published": "2026-12-23",
+    "link": "https://www.youtube.com/watch?v=XP1TiGlae_I",
+    "platform": "youtube"
+   },
+   {
     "id": "-Bfey0qT740",
     "title": "Someone Just Collapsed #shorts",
-    "views": 1321,
+    "views": 1338,
     "likes": 20,
     "comments": 0,
     "published": "2026-12-22",
@@ -15,8 +25,8 @@
    {
     "id": "uQoE9RW1whQ",
     "title": "Lost In The Woods #shorts",
-    "views": 1072,
-    "likes": 3,
+    "views": 1192,
+    "likes": 4,
     "comments": 1,
     "published": "2026-12-21",
     "link": "https://www.youtube.com/watch?v=uQoE9RW1whQ",
@@ -493,16 +503,6 @@
     "platform": "youtube"
    },
    {
-    "id": "lyweRKXeeEc",
-    "title": "Fruit Only Diet #shorts",
-    "views": 35,
-    "likes": 0,
-    "comments": 0,
-    "published": "2026-10-10",
-    "link": "https://www.youtube.com/watch?v=lyweRKXeeEc",
-    "platform": "youtube"
-   },
-   {
     "id": "7721825181299150102",
     "title": "Lost in the woods: stay put or keep walking? Without the sun, people walk in circles and don't even notice. #hiking #survival #lost #outdoors #mindblown Not medical advice. Music: \"Echoes of Time\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
     "views": 774,
@@ -515,7 +515,7 @@
    {
     "id": "7721326618513247510",
     "title": "Your smoke alarm wakes you at night. You may have less than two minutes. Four moves, and the third one most people skip. #firesafety #survival #smokealarm #lifehacks #mindblown Not medical advice. Music: \"Cut and Run\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
-    "views": 924,
+    "views": 925,
     "likes": 33,
     "comments": 1,
     "published": "2026-12-20",
@@ -535,7 +535,7 @@
    {
     "id": "7720474335118429462",
     "title": "Your Christmas tree catches fire. How long until the whole room burns? Less than you think, and here is what to do. #christmas #firesafety #christmastree #survival #mindblown Not medical advice. Music: \"Lightless Dawn\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
-    "views": 1088,
+    "views": 1089,
     "likes": 14,
     "comments": 1,
     "published": "2026-12-18",
@@ -703,10 +703,20 @@
     "platform": "tiktok"
    },
    {
+    "id": "18083229281451867",
+    "title": "How deep can a human go on one breath? Guess first. The pres",
+    "views": 198,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-12-23",
+    "link": "https://www.instagram.com/reel/DhSXWn9BVx-/",
+    "platform": "instagram"
+   },
+   {
     "id": "18063235649807737",
     "title": "Someone collapses next to you. Hands-only CPR is two steps: ",
-    "views": 1937,
-    "likes": 20,
+    "views": 1960,
+    "likes": 21,
     "comments": 1,
     "published": "2026-12-22",
     "link": "https://www.instagram.com/reel/DhPylpOxoFr/",
@@ -726,7 +736,7 @@
     "id": "18143858056728068",
     "title": "Your smoke alarm wakes you at night. You may have less than ",
     "views": 2035,
-    "likes": 20,
+    "likes": 19,
     "comments": 0,
     "published": "2026-12-20",
     "link": "https://www.instagram.com/reel/DhKo9cZsZam/",
@@ -795,7 +805,7 @@
    {
     "id": "18471454750139105",
     "title": "Your car is sinking. Open the window or wait for it to fill?",
-    "views": 1803,
+    "views": 1804,
     "likes": 13,
     "comments": 0,
     "published": "2026-11-28",
@@ -1035,7 +1045,7 @@
    {
     "id": "18096209804482737",
     "title": "No food, no water, no bathroom for months: how a bear's body",
-    "views": 2336,
+    "views": 2340,
     "likes": 39,
     "comments": 0,
     "published": "2026-11-01",
@@ -1861,7 +1871,7 @@
    {
     "id": "XoSMWe0hF6c",
     "title": "Six Glasses, One Touch #shorts",
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-21",
@@ -4175,7 +4185,7 @@
    {
     "id": "0iVYUbAu9Qk",
     "title": "Badain Jaran Singing Sand Dunes #shorts",
-    "views": 170,
+    "views": 173,
     "likes": 1,
     "comments": 0,
     "published": "2026-09-12",
@@ -4415,7 +4425,7 @@
    {
     "id": "iH1lOu-UgPU",
     "title": "The 7‑Color Hot Springs of Iceland’s Landmannalaugar #shorts",
-    "views": 213,
+    "views": 215,
     "likes": 2,
     "comments": 0,
     "published": "2026-09-04",
@@ -4735,9 +4745,19 @@
   ],
   "NextByte": [
    {
+    "id": "mBMSEbKQEZE",
+    "title": "The true cost of one carol",
+    "views": 3,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-12-23",
+    "link": "https://www.youtube.com/watch?v=mBMSEbKQEZE",
+    "platform": "youtube"
+   },
+   {
     "id": "msGfOP9zeBg",
     "title": "The return you never made",
-    "views": 4,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-22",
@@ -4747,7 +4767,7 @@
    {
     "id": "1iUr1EmQ7BE",
     "title": "The reindeer born as an ad",
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-21",
@@ -5147,9 +5167,19 @@
   ],
   "ColdCaseDaily": [
    {
+    "id": "pUoA_rEfzJc",
+    "title": "The Garden Monument With an Unbreakable Code #shorts",
+    "views": 72,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-12-23",
+    "link": "https://www.youtube.com/watch?v=pUoA_rEfzJc",
+    "platform": "youtube"
+   },
+   {
     "id": "4_5U1y1JLTI",
     "title": "A Composer's Secret Note That Nobody Can Read #shorts",
-    "views": 94,
+    "views": 106,
     "likes": 1,
     "comments": 0,
     "published": "2026-12-22",
@@ -5159,7 +5189,7 @@
    {
     "id": "i-YXxloMaDY",
     "title": "The Dead Sea Scroll That Lists Hidden Treasure #shorts",
-    "views": 157,
+    "views": 159,
     "likes": 1,
     "comments": 0,
     "published": "2026-12-21",
@@ -5637,16 +5667,6 @@
     "platform": "youtube"
    },
    {
-    "id": "4ETNAwickfw",
-    "title": "The Ghost Ship SS Baychimo #shorts",
-    "views": 30,
-    "likes": 0,
-    "comments": 0,
-    "published": "2026-10-05",
-    "link": "https://www.youtube.com/watch?v=4ETNAwickfw",
-    "platform": "youtube"
-   },
-   {
     "id": "ZDGSCZ5YHbc",
     "title": "The D.B. Cooper Hijacking: America's Greatest Unsolved Heist",
     "views": 13,
@@ -5857,9 +5877,19 @@
     "platform": "tiktok"
    },
    {
+    "id": "18050546303830537",
+    "title": "Under a marble copy of a Poussin painting at Shugborough Hal",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-12-23",
+    "link": "https://www.instagram.com/reel/DhSf05EJ9Q0/",
+    "platform": "instagram"
+   },
+   {
     "id": "18105857405382230",
     "title": "In 1897 composer Edward Elgar sent a young woman a note of 8",
-    "views": 1,
+    "views": 25,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-22",
@@ -6419,10 +6449,20 @@
   ],
   "Curio": [
    {
+    "id": "y8_qNHYIv1g",
+    "title": "Deception Island from space · ORBIT #044",
+    "views": 1014,
+    "likes": 11,
+    "comments": 0,
+    "published": "2026-12-23",
+    "link": "https://www.youtube.com/watch?v=y8_qNHYIv1g",
+    "platform": "youtube"
+   },
+   {
     "id": "hcxM56yHfZE",
     "title": "Santa Claus, Indiana from space · ORBIT #043",
-    "views": 620,
-    "likes": 5,
+    "views": 654,
+    "likes": 6,
     "comments": 3,
     "published": "2026-12-22",
     "link": "https://www.youtube.com/watch?v=hcxM56yHfZE",
@@ -6431,7 +6471,7 @@
    {
     "id": "weyCqsStjQI",
     "title": "North Pole, Alaska from space · ORBIT #042",
-    "views": 1418,
+    "views": 1425,
     "likes": 9,
     "comments": 0,
     "published": "2026-12-21",
@@ -6441,7 +6481,7 @@
    {
     "id": "DmHCqNm039E",
     "title": "Pituffik Space Base from space · ORBIT #040",
-    "views": 1025,
+    "views": 1026,
     "likes": 9,
     "comments": 0,
     "published": "2026-12-19",
@@ -6481,7 +6521,7 @@
    {
     "id": "3wljut6zu1g",
     "title": "Easter Island from space · ORBIT #035",
-    "views": 1110,
+    "views": 1111,
     "likes": 15,
     "comments": 0,
     "published": "2026-12-13",
@@ -6571,7 +6611,7 @@
    {
     "id": "eeL-Ihz0h6A",
     "title": "Mount Roraima from space · ORBIT #026",
-    "views": 1062,
+    "views": 1063,
     "likes": 12,
     "comments": 1,
     "published": "2026-12-04",
@@ -6601,7 +6641,7 @@
    {
     "id": "aRazz5XcbFE",
     "title": "Lake Retba from space · ORBIT #023",
-    "views": 548,
+    "views": 550,
     "likes": 1,
     "comments": 0,
     "published": "2026-12-01",
@@ -6611,7 +6651,7 @@
    {
     "id": "TK32iGUuZgI",
     "title": "Uluru from space · ORBIT #022",
-    "views": 1344,
+    "views": 1347,
     "likes": 16,
     "comments": 0,
     "published": "2026-11-30",
@@ -6829,9 +6869,19 @@
     "platform": "youtube"
    },
    {
+    "id": "18418218454094390",
+    "title": "Ships sail straight into the middle of this island. Deceptio",
+    "views": 1317,
+    "likes": 3,
+    "comments": 0,
+    "published": "2026-12-23",
+    "link": "https://www.instagram.com/reel/DhSQ506hHSA/",
+    "platform": "instagram"
+   },
+   {
     "id": "17916878337602391",
     "title": "This town has the world's only post office named Santa Claus",
-    "views": 127,
+    "views": 128,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-22",
