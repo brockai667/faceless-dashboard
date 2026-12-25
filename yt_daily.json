@@ -9301,7 +9301,7 @@
       }
     },
     "2026-12-19": {
-      "views": 3151,
+      "views": 3141,
       "subs": 2,
       "fac": {
         "UnexplainedDaily": {
@@ -9345,13 +9345,13 @@
           "s": 0
         },
         "MindBlownDaily": {
-          "v": 1359,
+          "v": 1349,
           "s": 0
         }
       }
     },
     "2026-12-20": {
-      "views": 363,
+      "views": 362,
       "subs": 0,
       "fac": {
         "UnexplainedDaily": {
@@ -9371,11 +9371,11 @@
           "s": 0
         },
         "NextByte": {
-          "v": 3,
+          "v": 4,
           "s": 0
         },
         "coldcasedaily667": {
-          "v": 235,
+          "v": 234,
           "s": 0
         },
         "WealthMindset": {
@@ -9387,7 +9387,7 @@
           "s": 0
         },
         "VitalityDaily": {
-          "v": 12,
+          "v": 11,
           "s": 0
         },
         "HiddenEarth667": {
@@ -9401,7 +9401,7 @@
       }
     },
     "2026-12-21": {
-      "views": 1586,
+      "views": 2666,
       "subs": 0,
       "fac": {
         "UnexplainedDaily": {
@@ -9443,9 +9443,63 @@
         "HiddenEarth667": {
           "v": 6,
           "s": 0
+        },
+        "MindBlownDaily": {
+          "v": 1080,
+          "s": 0
+        }
+      }
+    },
+    "2026-12-22": {
+      "views": 2274,
+      "subs": 1,
+      "fac": {
+        "UnexplainedDaily": {
+          "v": 0,
+          "s": 0
+        },
+        "DisciplineDaily": {
+          "v": 3,
+          "s": 0
+        },
+        "Entropy": {
+          "v": 0,
+          "s": 0
+        },
+        "Curio": {
+          "v": 686,
+          "s": 1
+        },
+        "NextByte": {
+          "v": 3,
+          "s": 0
+        },
+        "coldcasedaily667": {
+          "v": 114,
+          "s": 0
+        },
+        "WealthMindset": {
+          "v": 0,
+          "s": 0
+        },
+        "Lumora Music": {
+          "v": 0,
+          "s": 0
+        },
+        "VitalityDaily": {
+          "v": 0,
+          "s": 0
+        },
+        "HiddenEarth667": {
+          "v": 8,
+          "s": 0
+        },
+        "MindBlownDaily": {
+          "v": 1460,
+          "s": 0
         }
       }
     }
   },
-  "generated": "2026-12-24T12:41:04.042383Z"
+  "generated": "2026-12-25T12:28:18.199696Z"
 }
