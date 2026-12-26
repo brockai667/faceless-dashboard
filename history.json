@@ -22238,30 +22238,30 @@
     "date": "2026-12-26",
     "factories": 11,
     "yt_subs": 577,
-    "yt_views": 204512,
-    "yt_likes": 1404,
+    "yt_views": 204620,
+    "yt_likes": 1405,
     "tk_foll": 53,
     "tk_views": 59192,
     "tk_likes": 862,
     "ig_foll": 49,
-    "ig_views": 92724,
+    "ig_views": 92756,
     "ig_posts": 277,
     "videos": 791,
     "ig_videos": 277,
-    "ig_blocked": true,
+    "ig_blocked": false,
     "fac": {
       "MindBlownDaily": {
         "yf": 79,
-        "yv": 40767,
+        "yv": 40768,
         "tf": 43,
         "tv": 23811,
         "if": 25,
-        "iv": 67350,
+        "iv": 67354,
         "tvr": 23811,
-        "ivr": 67350,
+        "ivr": 67354,
         "yok": true,
         "tok": true,
-        "iok": false
+        "iok": true
       },
       "WealthMindset": {
         "yf": 31,
@@ -22274,7 +22274,7 @@
         "ivr": 659,
         "yok": true,
         "tok": true,
-        "iok": false
+        "iok": true
       },
       "UnexplainedDaily": {
         "yf": 135,
@@ -22291,7 +22291,7 @@
       },
       "BrainHeist": {
         "yf": 33,
-        "yv": 17549,
+        "yv": 17551,
         "tf": 6,
         "tv": 19955,
         "if": 6,
@@ -22300,11 +22300,11 @@
         "ivr": 5969,
         "yok": true,
         "tok": true,
-        "iok": false
+        "iok": true
       },
       "VitalityDaily": {
         "yf": 22,
-        "yv": 32473,
+        "yv": 32474,
         "tf": 0,
         "tv": 0,
         "if": 7,
@@ -22317,7 +22317,7 @@
       },
       "HiddenEarth": {
         "yf": 17,
-        "yv": 41482,
+        "yv": 41483,
         "tf": 0,
         "tv": 3,
         "if": 5,
@@ -22343,7 +22343,7 @@
       },
       "ColdCaseDaily": {
         "yf": 60,
-        "yv": 5600,
+        "yv": 5604,
         "tf": 1,
         "tv": 10238,
         "if": 5,
@@ -22352,20 +22352,20 @@
         "ivr": 3188,
         "yok": true,
         "tok": true,
-        "iok": false
+        "iok": true
       },
       "Curio": {
         "yf": 155,
-        "yv": 51792,
+        "yv": 51891,
         "tf": 0,
         "tv": 0,
         "if": 10,
-        "iv": 15540,
+        "iv": 15586,
         "tvr": 0,
-        "ivr": 15540,
+        "ivr": 15586,
         "yok": true,
         "tok": false,
-        "iok": false
+        "iok": true
       },
       "EyeHeist": {
         "yf": 11,
@@ -22378,7 +22378,7 @@
         "ivr": 0,
         "yok": true,
         "tok": false,
-        "iok": false
+        "iok": true
       },
       "Money Glitch": {
         "yf": 6,
