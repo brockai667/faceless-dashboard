@@ -1,11 +1,21 @@
 {
- "gen_at": "2026-12-29T04:10:47Z",
+ "gen_at": "2026-12-29T17:41:35Z",
  "factories": {
   "MindBlownDaily": [
    {
+    "id": "F5F5I2pjbdg",
+    "title": "You Just Fell Asleep",
+    "views": 1263,
+    "likes": 3,
+    "comments": 0,
+    "published": "2026-12-29",
+    "link": "https://www.youtube.com/watch?v=F5F5I2pjbdg",
+    "platform": "youtube"
+   },
+   {
     "id": "8GWIU6QSg4U",
     "title": "Stranded In A Snowstorm #shorts",
-    "views": 203,
+    "views": 208,
     "likes": 9,
     "comments": 0,
     "published": "2026-12-28",
@@ -45,7 +55,7 @@
    {
     "id": "-Bfey0qT740",
     "title": "Someone Just Collapsed #shorts",
-    "views": 1343,
+    "views": 1344,
     "likes": 20,
     "comments": 0,
     "published": "2026-12-22",
@@ -285,7 +295,7 @@
    {
     "id": "F4ZgqwOWv-k",
     "title": "Sleeping in a Hammock #shorts",
-    "views": 883,
+    "views": 884,
     "likes": 14,
     "comments": 0,
     "published": "2026-11-08",
@@ -493,20 +503,10 @@
     "platform": "youtube"
    },
    {
-    "id": "j0csYMAUK5g",
-    "title": "Protein Only Diet Effects #shorts",
-    "views": 844,
-    "likes": 14,
-    "comments": 0,
-    "published": "2026-10-16",
-    "link": "https://www.youtube.com/watch?v=j0csYMAUK5g",
-    "platform": "youtube"
-   },
-   {
     "id": "7724556425212546326",
     "title": "Four seconds asleep at highway speed. Guess how far your car goes without you. Not medical advice. Music: \"Cut and Run\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0 #driving #sleep #roadsafety",
-    "views": 287,
-    "likes": 6,
+    "views": 639,
+    "likes": 11,
     "comments": 0,
     "published": "2026-12-29",
     "link": "https://www.tiktok.com/@min.dblowndaily/video/7724556425212546326",
@@ -515,7 +515,7 @@
    {
     "id": "7724185893405347094",
     "title": "Your car is stuck in a snowstorm. Four steps the National Weather Service gives for waiting it out. Save this for winter. #winter #snowstorm #driving #survival #mindblown Not medical advice. Music: \"Cut and Run\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
-    "views": 712,
+    "views": 713,
     "likes": 12,
     "comments": 0,
     "published": "2026-12-28",
@@ -703,9 +703,19 @@
     "platform": "tiktok"
    },
    {
+    "id": "18036891641683723",
+    "title": "Four seconds asleep at highway speed. Guess how far your car",
+    "views": 2775,
+    "likes": 12,
+    "comments": 0,
+    "published": "2026-12-29",
+    "link": "https://www.instagram.com/reel/Dhh1Yi5oFN0/",
+    "platform": "instagram"
+   },
+   {
     "id": "18123026498128930",
     "title": "Your car is stuck in a snowstorm. Four steps the National We",
-    "views": 152,
+    "views": 159,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-28",
@@ -715,7 +725,7 @@
    {
     "id": "17963958411017616",
     "title": "Put two fingers on your wrist and count with me. Your heart ",
-    "views": 1742,
+    "views": 1744,
     "likes": 27,
     "comments": 0,
     "published": "2026-12-27",
@@ -1911,7 +1921,7 @@
    {
     "id": "lWqGOW8_9zY",
     "title": "20 socks, total darkness, one million dollars #shorts",
-    "views": 23,
+    "views": 24,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-25",
@@ -2141,7 +2151,7 @@
    {
     "id": "9xrSMo71ROI",
     "title": "Five Pirates, 100 Gold Coins #shorts",
-    "views": 36,
+    "views": 37,
     "likes": 0,
     "comments": 0,
     "published": "2026-11-30",
@@ -2411,8 +2421,8 @@
    {
     "id": "7724556851865455894",
     "title": "One ball breaks out, ring by ring. Every bounce plays the next note. Tune: Ode to Joy by Beethoven. #satisfying #music #beethoven",
-    "views": 167,
-    "likes": 0,
+    "views": 712,
+    "likes": 2,
     "comments": 0,
     "published": "2026-12-29",
     "link": "https://www.tiktok.com/@disciplinedaily667/video/7724556851865455894",
@@ -2609,9 +2619,39 @@
     "platform": "tiktok"
    },
    {
+    "id": "18084780359401213",
+    "title": "One ball breaks out, ring by ring. Every bounce plays the ne",
+    "views": 129,
+    "likes": 3,
+    "comments": 0,
+    "published": "2026-12-29",
+    "link": "https://www.instagram.com/reel/DhiRjEzBmPj/",
+    "platform": "instagram"
+   },
+   {
+    "id": "18007913912806005",
+    "title": "You throw a heavy iron anchor out of a boat. Does the pool r",
+    "views": 13,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-12-29",
+    "link": "https://www.instagram.com/reel/DhiQUGlhpKf/",
+    "platform": "instagram"
+   },
+   {
+    "id": "18106917050428981",
+    "title": "A $1,000,000 cube of cash rides on one answer: a $400 item a",
+    "views": 193,
+    "likes": 2,
+    "comments": 2,
+    "published": "2026-12-29",
+    "link": "https://www.instagram.com/reel/DhhtlL4uFrf/",
+    "platform": "instagram"
+   },
+   {
     "id": "17931109302201807",
     "title": "Plant 10 trees in 5 straight rows of 4 and a $5,000,000 vaul",
-    "views": 105,
+    "views": 117,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-28",
@@ -2621,8 +2661,8 @@
    {
     "id": "18225927289357560",
     "title": "$1,000,000 in diamonds if you make six glasses alternate ful",
-    "views": 42,
-    "likes": 0,
+    "views": 126,
+    "likes": 1,
     "comments": 0,
     "published": "2026-12-28",
     "link": "https://www.instagram.com/reel/DhfrMZ4SDkc/",
@@ -5809,8 +5849,8 @@
    {
     "id": "7724556107636690179",
     "title": "Looters dug it up in Germany in 1999. It is about 3,600 years old. 3D model, not a photo. Source: State Museum of Prehistory, Halle; emuseum-himmelswege.de #history #archaeology #nebraskydisc",
-    "views": 141,
-    "likes": 4,
+    "views": 717,
+    "likes": 10,
     "comments": 0,
     "published": "2026-12-29",
     "link": "https://www.tiktok.com/@coldcase_daily/video/7724556107636690179",
@@ -5819,7 +5859,7 @@
    {
     "id": "7724185564412382487",
     "title": "About 130 hollow bronze dodecahedra have been found across the northern Roman Empire. No Roman text mentions them, and nobody can prove what they were for. Case file: The Roman Dodecahedron. Photos (Wikimedia Commons): Chatsam, CC BY-SA 3.0. #unexplained #mystery #archaeology #history #RomanDodecahedron Music: \"Cut and Run\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
-    "views": 723,
+    "views": 726,
     "likes": 9,
     "comments": 1,
     "published": "2026-12-28",
@@ -6007,9 +6047,19 @@
     "platform": "tiktok"
    },
    {
+    "id": "18382630999210510",
+    "title": "Looters dug it up in Germany in 1999. It is about 3,600 year",
+    "views": 496,
+    "likes": 2,
+    "comments": 0,
+    "published": "2026-12-29",
+    "link": "https://www.instagram.com/reel/Dhh8SXYBd4T/",
+    "platform": "instagram"
+   },
+   {
     "id": "18114277586357422",
     "title": "About 130 hollow bronze dodecahedra have been found across t",
-    "views": 111,
+    "views": 114,
     "likes": 1,
     "comments": 0,
     "published": "2026-12-28",
@@ -6611,7 +6661,7 @@
    {
     "id": "rU7oc2iThLw",
     "title": "Krakatoa from space · ORBIT #048",
-    "views": 1035,
+    "views": 1037,
     "likes": 5,
     "comments": 0,
     "published": "2026-12-27",
@@ -6621,7 +6671,7 @@
    {
     "id": "poK5Tcyxnho",
     "title": "Gosses Bluff impact structure from space · ORBIT #047",
-    "views": 952,
+    "views": 953,
     "likes": 8,
     "comments": 0,
     "published": "2026-12-25",
@@ -6631,7 +6681,7 @@
    {
     "id": "7tb_BBCAOZ4",
     "title": "Clearwater Lakes from space · ORBIT #045",
-    "views": 1123,
+    "views": 1127,
     "likes": 9,
     "comments": 0,
     "published": "2026-12-24",
@@ -6741,7 +6791,7 @@
    {
     "id": "8p0NnDQd9r0",
     "title": "Kerguelen Islands from space · ORBIT #032",
-    "views": 1066,
+    "views": 1067,
     "likes": 16,
     "comments": 1,
     "published": "2026-12-10",
@@ -6781,7 +6831,7 @@
    {
     "id": "dqzurc0uNPU",
     "title": "Zhangjiajie National Forest Park from space · ORBIT #028",
-    "views": 1045,
+    "views": 1046,
     "likes": 10,
     "comments": 0,
     "published": "2026-12-06",
@@ -6791,7 +6841,7 @@
    {
     "id": "xV9CznY6jN0",
     "title": "Tsingy de Bemaraha National Park from space · ORBIT #027",
-    "views": 1043,
+    "views": 1044,
     "likes": 5,
     "comments": 0,
     "published": "2026-12-05",
@@ -6851,7 +6901,7 @@
    {
     "id": "A0IQAfisnnQ",
     "title": "Bingham Canyon Mine from space · ORBIT #021",
-    "views": 1304,
+    "views": 1306,
     "likes": 7,
     "comments": 0,
     "published": "2026-11-29",
@@ -6861,8 +6911,8 @@
    {
     "id": "Mn8dJxKOBsI",
     "title": "Meteor Crater from space · ORBIT #020",
-    "views": 4377,
-    "likes": 45,
+    "views": 4382,
+    "likes": 46,
     "comments": 1,
     "published": "2026-11-28",
     "link": "https://www.youtube.com/watch?v=Mn8dJxKOBsI",
@@ -7059,9 +7109,19 @@
     "platform": "youtube"
    },
    {
+    "id": "18032058278936551",
+    "title": "This volcano has burned continuously since at least nineteen",
+    "views": 146,
+    "likes": 2,
+    "comments": 0,
+    "published": "2026-12-29",
+    "link": "https://www.instagram.com/reel/DhhtTnVuCux/",
+    "platform": "instagram"
+   },
+   {
     "id": "18105548822430558",
     "title": "This volcano erupts carbonatitic lava. Ol Doinyo Lengai, Tan",
-    "views": 131,
+    "views": 132,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-28",
