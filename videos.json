@@ -1,11 +1,21 @@
 {
- "gen_at": "2026-12-31T02:20:37Z",
+ "gen_at": "2026-12-31T17:41:43Z",
  "factories": {
   "MindBlownDaily": [
    {
+    "id": "w0VnCstUdXE",
+    "title": "You Grabbed A Hot Pan",
+    "views": 1127,
+    "likes": 10,
+    "comments": 0,
+    "published": "2026-12-31",
+    "link": "https://www.youtube.com/watch?v=w0VnCstUdXE",
+    "platform": "youtube"
+   },
+   {
     "id": "W9_FFZHrSoY",
     "title": "Everything Goes Black",
-    "views": 1083,
+    "views": 1084,
     "likes": 8,
     "comments": 0,
     "published": "2026-12-30",
@@ -15,7 +25,7 @@
    {
     "id": "F5F5I2pjbdg",
     "title": "You Just Fell Asleep",
-    "views": 1355,
+    "views": 1389,
     "likes": 3,
     "comments": 0,
     "published": "2026-12-29",
@@ -35,7 +45,7 @@
    {
     "id": "VmUPqASzIms",
     "title": "Your Heart Never Stops #shorts",
-    "views": 1200,
+    "views": 1202,
     "likes": 6,
     "comments": 2,
     "published": "2026-12-27",
@@ -493,16 +503,6 @@
     "platform": "youtube"
    },
    {
-    "id": "iJLdiJDB7N4",
-    "title": "Climbing a Sand Dune #shorts",
-    "views": 1052,
-    "likes": 7,
-    "comments": 0,
-    "published": "2026-10-18",
-    "link": "https://www.youtube.com/watch?v=iJLdiJDB7N4",
-    "platform": "youtube"
-   },
-   {
     "id": "7724927530314091798",
     "title": "You stand up too fast and the room goes dark. Try the squeeze with me and see what it does inside your body. Not medical advice. Music: \"Lightless Dawn\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0 #humanbody #dizzy #health",
     "views": 695,
@@ -703,10 +703,20 @@
     "platform": "tiktok"
    },
    {
+    "id": "18110796728450354",
+    "title": "You burned your hand on a hot pan. Ice, butter or the tap? O",
+    "views": 1873,
+    "likes": 1,
+    "comments": 0,
+    "published": "2026-12-31",
+    "link": "https://www.instagram.com/reel/DhmxWoCBfAU/",
+    "platform": "instagram"
+   },
+   {
     "id": "18118966802133529",
     "title": "You stand up too fast and the room goes dark. Try the squeez",
-    "views": 1411,
-    "likes": 28,
+    "views": 1417,
+    "likes": 29,
     "comments": 0,
     "published": "2026-12-30",
     "link": "https://www.instagram.com/reel/DhkM5eft59L/",
@@ -765,7 +775,7 @@
    {
     "id": "18063235649807737",
     "title": "Someone collapses next to you. Hands-only CPR is two steps: ",
-    "views": 1964,
+    "views": 1965,
     "likes": 21,
     "comments": 1,
     "published": "2026-12-22",
@@ -1345,7 +1355,7 @@
    {
     "id": "17947140423296056",
     "title": "Minute by minute: how your pupils, night-vision cells and br",
-    "views": 1673,
+    "views": 1675,
     "likes": 10,
     "comments": 0,
     "published": "2026-10-04",
@@ -1407,7 +1417,7 @@
    {
     "id": "_oNdXVOqx3o",
     "title": "Suddenly Rich S2 · Part 4: Nine Days #shorts",
-    "views": 11,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-27",
@@ -1727,9 +1737,19 @@
   ],
   "UnexplainedDaily": [
    {
+    "id": "rJN-BflQ2Ts",
+    "title": "There Is a Bear in My Bed and He Took the Blanket",
+    "views": 1239,
+    "likes": 29,
+    "comments": 1,
+    "published": "2026-12-31",
+    "link": "https://www.youtube.com/watch?v=rJN-BflQ2Ts",
+    "platform": "youtube"
+   },
+   {
     "id": "WtssL2AG7do",
     "title": "I Destroyed the Wrong House. He's Still in the Shower.",
-    "views": 1111,
+    "views": 1123,
     "likes": 22,
     "comments": 1,
     "published": "2026-12-30",
@@ -1739,7 +1759,7 @@
    {
     "id": "7725098228701547798",
     "title": "he had it for two years #funny #storytime #fail #construction",
-    "views": 857,
+    "views": 862,
     "likes": 8,
     "comments": 0,
     "published": "2026-12-30",
@@ -1939,10 +1959,20 @@
   ],
   "BrainHeist": [
    {
+    "id": "MZV6djTUs2g",
+    "title": "It Draws Until It Gets Out",
+    "views": 767,
+    "likes": 7,
+    "comments": 0,
+    "published": "2026-12-31",
+    "link": "https://www.youtube.com/watch?v=MZV6djTUs2g",
+    "platform": "youtube"
+   },
+   {
     "id": "xrOb40o4RfQ",
     "title": "One Ball, Then Two",
-    "views": 1059,
-    "likes": 8,
+    "views": 1160,
+    "likes": 9,
     "comments": 0,
     "published": "2026-12-30",
     "link": "https://www.youtube.com/watch?v=xrOb40o4RfQ",
@@ -1951,7 +1981,7 @@
    {
     "id": "-qvwHN2gh08",
     "title": "The Last Ring Holds On",
-    "views": 1139,
+    "views": 1154,
     "likes": 4,
     "comments": 0,
     "published": "2026-12-30",
@@ -2001,7 +2031,7 @@
    {
     "id": "b2kxpsgm6ow",
     "title": "The Apple That Never Left #shorts",
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-20",
@@ -2429,16 +2459,6 @@
     "platform": "youtube"
    },
    {
-    "id": "_bfkOUlbtqg",
-    "title": "The Meerkat Who Reads Minds #shorts",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "published": "2026-11-06",
-    "link": "https://www.youtube.com/watch?v=_bfkOUlbtqg",
-    "platform": "youtube"
-   },
-   {
     "id": "7724927837249080598",
     "title": "Break a ring and the ball splits, up to four balls. Every bounce plays the next note of Für Elise by Beethoven. #satisfying #music #furelise",
     "views": 701,
@@ -2639,9 +2659,19 @@
     "platform": "tiktok"
    },
    {
+    "id": "17973608052214706",
+    "title": "Every bounce pulls a new thread until a gap opens. Tune: In ",
+    "views": 120,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-12-31",
+    "link": "https://www.instagram.com/reel/Dhmyfe2OC1g/",
+    "platform": "instagram"
+   },
+   {
     "id": "18043923794854124",
     "title": "All four walls of this cabin face south. A bear walks by. Na",
-    "views": 57,
+    "views": 112,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-30",
@@ -3953,7 +3983,7 @@
    {
     "id": "yftiK4siohY",
     "title": "Are Sardines Unsafe Due to Mercury? #shorts",
-    "views": 319,
+    "views": 320,
     "likes": 2,
     "comments": 0,
     "published": "2026-09-06",
@@ -4093,7 +4123,7 @@
    {
     "id": "e8K1IsQQC-Y",
     "title": "Apple Cider Vinegar: Fat‑Melting Myth? #shorts",
-    "views": 174,
+    "views": 175,
     "likes": 0,
     "comments": 0,
     "published": "2026-08-30",
@@ -4143,7 +4173,7 @@
    {
     "id": "OBh_AK-HiZI",
     "title": "Is Coconut Water a Better Post‑Workout Drink Than Sports Drinks? #shorts",
-    "views": 837,
+    "views": 840,
     "likes": 6,
     "comments": 0,
     "published": "2026-08-27",
@@ -4945,9 +4975,19 @@
   ],
   "NextByte": [
    {
+    "id": "04Cvi8IMiF8",
+    "title": "Out of the Tunnel, Into the Rain",
+    "views": 174,
+    "likes": 1,
+    "comments": 0,
+    "published": "2026-12-31",
+    "link": "https://www.youtube.com/watch?v=04Cvi8IMiF8",
+    "platform": "youtube"
+   },
+   {
     "id": "Y54meCSstrs",
     "title": "The Long Way Home in the Snow",
-    "views": 134,
+    "views": 141,
     "likes": 1,
     "comments": 0,
     "published": "2026-12-30",
@@ -4957,7 +4997,7 @@
    {
     "id": "9S307A6TAaY",
     "title": "Almost Home on a Rainy Night",
-    "views": 63,
+    "views": 69,
     "likes": 2,
     "comments": 0,
     "published": "2026-12-30",
@@ -5427,9 +5467,19 @@
   ],
   "ColdCaseDaily": [
    {
+    "id": "aJrIoBNbF8w",
+    "title": "They Blew Up This Stone Ball to Find Gold Inside",
+    "views": 942,
+    "likes": 10,
+    "comments": 0,
+    "published": "2026-12-31",
+    "link": "https://www.youtube.com/watch?v=aJrIoBNbF8w",
+    "platform": "youtube"
+   },
+   {
     "id": "KucZFzd8_Ig",
     "title": "The Stone You Can Read in Four Directions",
-    "views": 1418,
+    "views": 1831,
     "likes": 15,
     "comments": 0,
     "published": "2026-12-30",
@@ -5439,8 +5489,8 @@
    {
     "id": "RUre0KqKU_g",
     "title": "The Nebra Sky Disc Was Taken for a Bucket Lid",
-    "views": 36,
-    "likes": 0,
+    "views": 62,
+    "likes": 1,
     "comments": 0,
     "published": "2026-12-30",
     "link": "https://www.youtube.com/watch?v=RUre0KqKU_g",
@@ -5917,16 +5967,6 @@
     "platform": "youtube"
    },
    {
-    "id": "px0WzQAyexQ",
-    "title": "The Kentucky Meat Shower #shorts",
-    "views": 9,
-    "likes": 0,
-    "comments": 0,
-    "published": "2026-10-11",
-    "link": "https://www.youtube.com/watch?v=px0WzQAyexQ",
-    "platform": "youtube"
-   },
-   {
     "id": "ZDGSCZ5YHbc",
     "title": "The D.B. Cooper Hijacking: America's Greatest Unsolved Heist",
     "views": 13,
@@ -6137,10 +6177,20 @@
     "platform": "tiktok"
    },
    {
+    "id": "18086109158380923",
+    "title": "Six stone balls once stood in the south of Costa Rica. They ",
+    "views": 1621,
+    "likes": 2,
+    "comments": 0,
+    "published": "2026-12-31",
+    "link": "https://www.instagram.com/reel/DhmxBtySpS4/",
+    "platform": "instagram"
+   },
+   {
     "id": "18073584233647754",
     "title": "Five words: ROTAS OPERA TENET AREPO SATOR. Read them forward",
-    "views": 2865,
-    "likes": 54,
+    "views": 2940,
+    "likes": 55,
     "comments": 0,
     "published": "2026-12-30",
     "link": "https://www.instagram.com/reel/DhkM0BgP7ze/",
@@ -6149,7 +6199,7 @@
    {
     "id": "18382630999210510",
     "title": "Looters dug it up in Germany in 1999. It is about 3,600 year",
-    "views": 1339,
+    "views": 1341,
     "likes": 8,
     "comments": 0,
     "published": "2026-12-29",
@@ -6759,9 +6809,19 @@
   ],
   "Curio": [
    {
+    "id": "shXTCE_oqSY",
+    "title": "Mount Nyiragongo from space · ORBIT #051",
+    "views": 269,
+    "likes": 4,
+    "comments": 0,
+    "published": "2026-12-31",
+    "link": "https://www.youtube.com/watch?v=shXTCE_oqSY",
+    "platform": "youtube"
+   },
+   {
     "id": "WMoswb-VOzk",
     "title": "Erta Ale from space · ORBIT #050",
-    "views": 64,
+    "views": 65,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-30",
@@ -6771,7 +6831,7 @@
    {
     "id": "rU7oc2iThLw",
     "title": "Krakatoa from space · ORBIT #048",
-    "views": 1039,
+    "views": 1040,
     "likes": 5,
     "comments": 0,
     "published": "2026-12-27",
@@ -6781,7 +6841,7 @@
    {
     "id": "poK5Tcyxnho",
     "title": "Gosses Bluff impact structure from space · ORBIT #047",
-    "views": 956,
+    "views": 957,
     "likes": 8,
     "comments": 0,
     "published": "2026-12-25",
@@ -6801,7 +6861,7 @@
    {
     "id": "y8_qNHYIv1g",
     "title": "Deception Island from space · ORBIT #044",
-    "views": 1099,
+    "views": 1100,
     "likes": 10,
     "comments": 0,
     "published": "2026-12-23",
@@ -6821,7 +6881,7 @@
    {
     "id": "weyCqsStjQI",
     "title": "North Pole, Alaska from space · ORBIT #042",
-    "views": 1477,
+    "views": 1478,
     "likes": 8,
     "comments": 0,
     "published": "2026-12-21",
@@ -7217,6 +7277,16 @@
     "published": "2026-11-02",
     "link": "https://www.youtube.com/watch?v=LnBkDYg2GLY",
     "platform": "youtube"
+   },
+   {
+    "id": "18137920393689607",
+    "title": "This volcano holds a lava lake two kilometres wide, burning ",
+    "views": 71,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-12-31",
+    "link": "https://www.instagram.com/reel/Dhm3TnDB1ov/",
+    "platform": "instagram"
    },
    {
     "id": "18032058278936551",
