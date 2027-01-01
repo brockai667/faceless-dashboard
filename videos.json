@@ -1,11 +1,11 @@
 {
- "gen_at": "2027-01-01T17:55:07Z",
+ "gen_at": "2027-01-01T21:53:39Z",
  "factories": {
   "MindBlownDaily": [
    {
     "id": "ddfnCOJ6_gA",
     "title": "You Wake Up And Can't Move",
-    "views": 1251,
+    "views": 1270,
     "likes": 11,
     "comments": 0,
     "published": "2027-01-01",
@@ -35,7 +35,7 @@
    {
     "id": "F5F5I2pjbdg",
     "title": "You Just Fell Asleep",
-    "views": 1415,
+    "views": 1416,
     "likes": 3,
     "comments": 0,
     "published": "2026-12-29",
@@ -705,7 +705,7 @@
    {
     "id": "18664138468027828",
     "title": "Someone is standing at your door and only your eyes work. On",
-    "views": 515,
+    "views": 516,
     "likes": 11,
     "comments": 0,
     "published": "2027-01-01",
@@ -1749,8 +1749,8 @@
    {
     "id": "yIIA7Be8uRk",
     "title": "Someone Lives in My Attic. He Made Dinner.",
-    "views": 35,
-    "likes": 3,
+    "views": 52,
+    "likes": 4,
     "comments": 0,
     "published": "2027-01-01",
     "link": "https://www.youtube.com/watch?v=yIIA7Be8uRk",
@@ -1981,7 +1981,7 @@
    {
     "id": "gLQdYMTk05M",
     "title": "Seven Gold Rings, One Way Out",
-    "views": 820,
+    "views": 825,
     "likes": 7,
     "comments": 0,
     "published": "2027-01-01",
@@ -1991,7 +1991,7 @@
    {
     "id": "MZV6djTUs2g",
     "title": "It Draws Until It Gets Out",
-    "views": 812,
+    "views": 808,
     "likes": 7,
     "comments": 0,
     "published": "2026-12-31",
@@ -2001,7 +2001,7 @@
    {
     "id": "xrOb40o4RfQ",
     "title": "One Ball, Then Two",
-    "views": 1196,
+    "views": 1197,
     "likes": 9,
     "comments": 0,
     "published": "2026-12-30",
@@ -2011,7 +2011,7 @@
    {
     "id": "-qvwHN2gh08",
     "title": "The Last Ring Holds On",
-    "views": 1309,
+    "views": 1312,
     "likes": 6,
     "comments": 0,
     "published": "2026-12-30",
@@ -4665,7 +4665,7 @@
    {
     "id": "JemVqblJphs",
     "title": "Why Mono Lake’s Towering Tufas Defy Time #shorts",
-    "views": 92,
+    "views": 93,
     "likes": 0,
     "comments": 0,
     "published": "2026-09-05",
@@ -5509,7 +5509,7 @@
    {
     "id": "cc1gzHhRFCQ",
     "title": "The Baghdad Battery Was Probably Not a Battery",
-    "views": 42,
+    "views": 43,
     "likes": 5,
     "comments": 0,
     "published": "2027-01-01",
@@ -5519,7 +5519,7 @@
    {
     "id": "aJrIoBNbF8w",
     "title": "They Blew Up This Stone Ball to Find Gold Inside",
-    "views": 1818,
+    "views": 1823,
     "likes": 11,
     "comments": 0,
     "published": "2026-12-31",
@@ -5529,7 +5529,7 @@
    {
     "id": "KucZFzd8_Ig",
     "title": "The Stone You Can Read in Four Directions",
-    "views": 2097,
+    "views": 2104,
     "likes": 15,
     "comments": 0,
     "published": "2026-12-30",
@@ -6019,7 +6019,7 @@
    {
     "id": "7724927203682700566",
     "title": "Five words: ROTAS OPERA TENET AREPO SATOR. Read them forwards, backwards, up or down and you get the same five. The oldest known copy was scratched on a column in Pompeii. AREPO is found nowhere else in Latin, and nobody agrees what the words mean together. 3D model, not a photo. The column is simplified. Sources: Berlin Papyrus Database (Staatliche Museen zu Berlin), Roman Inscriptions of Britain 2447.20, University of Kent. #history #archaeology #latin #pompeii #satorsquare",
-    "views": 727,
+    "views": 728,
     "likes": 9,
     "comments": 0,
     "published": "2026-12-30",
@@ -6219,7 +6219,7 @@
    {
     "id": "18110433110015161",
     "title": "A clay jar with a copper tube and an iron rod, dug up near B",
-    "views": 2474,
+    "views": 2495,
     "likes": 16,
     "comments": 0,
     "published": "2027-01-01",
@@ -6239,7 +6239,7 @@
    {
     "id": "18073584233647754",
     "title": "Five words: ROTAS OPERA TENET AREPO SATOR. Read them forward",
-    "views": 2975,
+    "views": 2983,
     "likes": 56,
     "comments": 0,
     "published": "2026-12-30",
@@ -6259,7 +6259,7 @@
    {
     "id": "18114277586357422",
     "title": "About 130 hollow bronze dodecahedra have been found across t",
-    "views": 114,
+    "views": 115,
     "likes": 1,
     "comments": 0,
     "published": "2026-12-28",
@@ -6309,7 +6309,7 @@
    {
     "id": "18087236168423347",
     "title": "A Dead Sea Scroll made of copper lists 64 hiding places for ",
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-21",
@@ -6861,7 +6861,7 @@
    {
     "id": "P4x3XaMZvV8",
     "title": "Ijen from space · ORBIT #052",
-    "views": 212,
+    "views": 218,
     "likes": 3,
     "comments": 0,
     "published": "2027-01-01",
@@ -6871,7 +6871,7 @@
    {
     "id": "shXTCE_oqSY",
     "title": "Mount Nyiragongo from space · ORBIT #051",
-    "views": 402,
+    "views": 408,
     "likes": 4,
     "comments": 0,
     "published": "2026-12-31",
