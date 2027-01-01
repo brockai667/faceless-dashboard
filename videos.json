@@ -1,11 +1,21 @@
 {
- "gen_at": "2026-12-31T21:39:25Z",
+ "gen_at": "2027-01-01T17:55:07Z",
  "factories": {
   "MindBlownDaily": [
    {
+    "id": "ddfnCOJ6_gA",
+    "title": "You Wake Up And Can't Move",
+    "views": 1251,
+    "likes": 11,
+    "comments": 0,
+    "published": "2027-01-01",
+    "link": "https://www.youtube.com/watch?v=ddfnCOJ6_gA",
+    "platform": "youtube"
+   },
+   {
     "id": "w0VnCstUdXE",
     "title": "You Grabbed A Hot Pan",
-    "views": 1129,
+    "views": 1152,
     "likes": 11,
     "comments": 0,
     "published": "2026-12-31",
@@ -15,8 +25,8 @@
    {
     "id": "W9_FFZHrSoY",
     "title": "Everything Goes Black",
-    "views": 1084,
-    "likes": 8,
+    "views": 1346,
+    "likes": 13,
     "comments": 0,
     "published": "2026-12-30",
     "link": "https://www.youtube.com/watch?v=W9_FFZHrSoY",
@@ -25,7 +35,7 @@
    {
     "id": "F5F5I2pjbdg",
     "title": "You Just Fell Asleep",
-    "views": 1397,
+    "views": 1415,
     "likes": 3,
     "comments": 0,
     "published": "2026-12-29",
@@ -493,16 +503,6 @@
     "platform": "youtube"
    },
    {
-    "id": "uGad_W-USEE",
-    "title": "Floating in a Pool #shorts",
-    "views": 1014,
-    "likes": 12,
-    "comments": 0,
-    "published": "2026-10-19",
-    "link": "https://www.youtube.com/watch?v=uGad_W-USEE",
-    "platform": "youtube"
-   },
-   {
     "id": "7724927530314091798",
     "title": "You stand up too fast and the room goes dark. Try the squeeze with me and see what it does inside your body. Not medical advice. Music: \"Lightless Dawn\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0 #humanbody #dizzy #health",
     "views": 695,
@@ -703,9 +703,19 @@
     "platform": "tiktok"
    },
    {
+    "id": "18664138468027828",
+    "title": "Someone is standing at your door and only your eyes work. On",
+    "views": 515,
+    "likes": 11,
+    "comments": 0,
+    "published": "2027-01-01",
+    "link": "https://www.instagram.com/reel/DhpYdHlSj0X/",
+    "platform": "instagram"
+   },
+   {
     "id": "18110796728450354",
     "title": "You burned your hand on a hot pan. Ice, butter or the tap? O",
-    "views": 1873,
+    "views": 1875,
     "likes": 1,
     "comments": 0,
     "published": "2026-12-31",
@@ -715,7 +725,7 @@
    {
     "id": "18118966802133529",
     "title": "You stand up too fast and the room goes dark. Try the squeez",
-    "views": 1417,
+    "views": 1418,
     "likes": 29,
     "comments": 0,
     "published": "2026-12-30",
@@ -885,7 +895,7 @@
    {
     "id": "17927506137263272",
     "title": "Pull nine G in a fighter jet and your sight shuts down in st",
-    "views": 2194,
+    "views": 2195,
     "likes": 31,
     "comments": 0,
     "published": "2026-11-26",
@@ -1737,9 +1747,19 @@
   ],
   "UnexplainedDaily": [
    {
+    "id": "yIIA7Be8uRk",
+    "title": "Someone Lives in My Attic. He Made Dinner.",
+    "views": 35,
+    "likes": 3,
+    "comments": 0,
+    "published": "2027-01-01",
+    "link": "https://www.youtube.com/watch?v=yIIA7Be8uRk",
+    "platform": "youtube"
+   },
+   {
     "id": "rJN-BflQ2Ts",
     "title": "There Is a Bear in My Bed and He Took the Blanket",
-    "views": 1245,
+    "views": 1278,
     "likes": 29,
     "comments": 1,
     "published": "2026-12-31",
@@ -1749,8 +1769,8 @@
    {
     "id": "WtssL2AG7do",
     "title": "I Destroyed the Wrong House. He's Still in the Shower.",
-    "views": 1111,
-    "likes": 23,
+    "views": 1354,
+    "likes": 27,
     "comments": 1,
     "published": "2026-12-30",
     "link": "https://www.youtube.com/watch?v=WtssL2AG7do",
@@ -1759,7 +1779,7 @@
    {
     "id": "7725098228701547798",
     "title": "he had it for two years #funny #storytime #fail #construction",
-    "views": 862,
+    "views": 868,
     "likes": 8,
     "comments": 0,
     "published": "2026-12-30",
@@ -1959,6 +1979,16 @@
   ],
   "BrainHeist": [
    {
+    "id": "gLQdYMTk05M",
+    "title": "Seven Gold Rings, One Way Out",
+    "views": 820,
+    "likes": 7,
+    "comments": 0,
+    "published": "2027-01-01",
+    "link": "https://www.youtube.com/watch?v=gLQdYMTk05M",
+    "platform": "youtube"
+   },
+   {
     "id": "MZV6djTUs2g",
     "title": "It Draws Until It Gets Out",
     "views": 812,
@@ -1971,7 +2001,7 @@
    {
     "id": "xrOb40o4RfQ",
     "title": "One Ball, Then Two",
-    "views": 1172,
+    "views": 1196,
     "likes": 9,
     "comments": 0,
     "published": "2026-12-30",
@@ -1981,8 +2011,8 @@
    {
     "id": "-qvwHN2gh08",
     "title": "The Last Ring Holds On",
-    "views": 1155,
-    "likes": 4,
+    "views": 1309,
+    "likes": 6,
     "comments": 0,
     "published": "2026-12-30",
     "link": "https://www.youtube.com/watch?v=-qvwHN2gh08",
@@ -1991,7 +2021,7 @@
    {
     "id": "lWqGOW8_9zY",
     "title": "20 socks, total darkness, one million dollars #shorts",
-    "views": 25,
+    "views": 27,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-25",
@@ -2449,16 +2479,6 @@
     "platform": "youtube"
    },
    {
-    "id": "qYdPVuYMqkM",
-    "title": "The Chessboard Nobody Can Cover #shorts",
-    "views": 1,
-    "likes": 0,
-    "comments": 0,
-    "published": "2026-11-07",
-    "link": "https://www.youtube.com/watch?v=qYdPVuYMqkM",
-    "platform": "youtube"
-   },
-   {
     "id": "7724927837249080598",
     "title": "Break a ring and the ball splits, up to four balls. Every bounce plays the next note of Für Elise by Beethoven. #satisfying #music #furelise",
     "views": 701,
@@ -2657,6 +2677,16 @@
     "published": "2026-11-19",
     "link": "https://www.tiktok.com/@disciplinedaily667/video/7709895687441239318",
     "platform": "tiktok"
+   },
+   {
+    "id": "18104684117389312",
+    "title": "The ball needs one gap in every ring. Each bounce plays the ",
+    "views": 131,
+    "likes": 1,
+    "comments": 0,
+    "published": "2027-01-01",
+    "link": "https://www.instagram.com/reel/DhpXeMChr17/",
+    "platform": "instagram"
    },
    {
     "id": "17973608052214706",
@@ -3813,7 +3843,7 @@
    {
     "id": "40MChtnPm8U",
     "title": "Raw Steel Cut Oats Myth #shorts",
-    "views": 39,
+    "views": 43,
     "likes": 0,
     "comments": 0,
     "published": "2026-09-14",
@@ -4595,7 +4625,7 @@
    {
     "id": "Nw9nHT3a-Qg",
     "title": "Blue Lagoon of Icelandic Volcano #shorts",
-    "views": 71,
+    "views": 72,
     "likes": 0,
     "comments": 0,
     "published": "2026-09-06",
@@ -4975,9 +5005,19 @@
   ],
   "NextByte": [
    {
+    "id": "29FOl_-EA-4",
+    "title": "First Drive of the New Year",
+    "views": 407,
+    "likes": 2,
+    "comments": 0,
+    "published": "2027-01-01",
+    "link": "https://www.youtube.com/watch?v=29FOl_-EA-4",
+    "platform": "youtube"
+   },
+   {
     "id": "04Cvi8IMiF8",
     "title": "Out of the Tunnel, Into the Rain",
-    "views": 174,
+    "views": 177,
     "likes": 1,
     "comments": 0,
     "published": "2026-12-31",
@@ -4987,7 +5027,7 @@
    {
     "id": "Y54meCSstrs",
     "title": "The Long Way Home in the Snow",
-    "views": 143,
+    "views": 149,
     "likes": 1,
     "comments": 0,
     "published": "2026-12-30",
@@ -4997,7 +5037,7 @@
    {
     "id": "9S307A6TAaY",
     "title": "Almost Home on a Rainy Night",
-    "views": 69,
+    "views": 70,
     "likes": 2,
     "comments": 0,
     "published": "2026-12-30",
@@ -5467,10 +5507,20 @@
   ],
   "ColdCaseDaily": [
    {
+    "id": "cc1gzHhRFCQ",
+    "title": "The Baghdad Battery Was Probably Not a Battery",
+    "views": 42,
+    "likes": 5,
+    "comments": 0,
+    "published": "2027-01-01",
+    "link": "https://www.youtube.com/watch?v=cc1gzHhRFCQ",
+    "platform": "youtube"
+   },
+   {
     "id": "aJrIoBNbF8w",
     "title": "They Blew Up This Stone Ball to Find Gold Inside",
-    "views": 1057,
-    "likes": 10,
+    "views": 1818,
+    "likes": 11,
     "comments": 0,
     "published": "2026-12-31",
     "link": "https://www.youtube.com/watch?v=aJrIoBNbF8w",
@@ -5479,7 +5529,7 @@
    {
     "id": "KucZFzd8_Ig",
     "title": "The Stone You Can Read in Four Directions",
-    "views": 1894,
+    "views": 2097,
     "likes": 15,
     "comments": 0,
     "published": "2026-12-30",
@@ -5489,7 +5539,7 @@
    {
     "id": "RUre0KqKU_g",
     "title": "The Nebra Sky Disc Was Taken for a Bucket Lid",
-    "views": 75,
+    "views": 103,
     "likes": 1,
     "comments": 0,
     "published": "2026-12-30",
@@ -5499,7 +5549,7 @@
    {
     "id": "KjmeSydCa8U",
     "title": "The Roman Cup That Turns From Green to Red #shorts",
-    "views": 229,
+    "views": 230,
     "likes": 2,
     "comments": 0,
     "published": "2026-12-27",
@@ -5957,16 +6007,6 @@
     "platform": "youtube"
    },
    {
-    "id": "9nUjUXRbIS4",
-    "title": "The Rendlesham Forest Incident #shorts",
-    "views": 5,
-    "likes": 0,
-    "comments": 0,
-    "published": "2026-10-12",
-    "link": "https://www.youtube.com/watch?v=9nUjUXRbIS4",
-    "platform": "youtube"
-   },
-   {
     "id": "ZDGSCZ5YHbc",
     "title": "The D.B. Cooper Hijacking: America's Greatest Unsolved Heist",
     "views": 13,
@@ -6177,9 +6217,19 @@
     "platform": "tiktok"
    },
    {
+    "id": "18110433110015161",
+    "title": "A clay jar with a copper tube and an iron rod, dug up near B",
+    "views": 2474,
+    "likes": 16,
+    "comments": 0,
+    "published": "2027-01-01",
+    "link": "https://www.instagram.com/reel/DhpZPetKlAE/",
+    "platform": "instagram"
+   },
+   {
     "id": "18086109158380923",
     "title": "Six stone balls once stood in the south of Costa Rica. They ",
-    "views": 1630,
+    "views": 1657,
     "likes": 2,
     "comments": 0,
     "published": "2026-12-31",
@@ -6189,8 +6239,8 @@
    {
     "id": "18073584233647754",
     "title": "Five words: ROTAS OPERA TENET AREPO SATOR. Read them forward",
-    "views": 2947,
-    "likes": 55,
+    "views": 2975,
+    "likes": 56,
     "comments": 0,
     "published": "2026-12-30",
     "link": "https://www.instagram.com/reel/DhkM0BgP7ze/",
@@ -6199,7 +6249,7 @@
    {
     "id": "18382630999210510",
     "title": "Looters dug it up in Germany in 1999. It is about 3,600 year",
-    "views": 1341,
+    "views": 1342,
     "likes": 8,
     "comments": 0,
     "published": "2026-12-29",
@@ -6219,7 +6269,7 @@
    {
     "id": "18121221806137001",
     "title": "The Lycurgus Cup is a Roman glass cup that looks green until",
-    "views": 86,
+    "views": 87,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-27",
@@ -6809,9 +6859,19 @@
   ],
   "Curio": [
    {
+    "id": "P4x3XaMZvV8",
+    "title": "Ijen from space · ORBIT #052",
+    "views": 212,
+    "likes": 3,
+    "comments": 0,
+    "published": "2027-01-01",
+    "link": "https://www.youtube.com/watch?v=P4x3XaMZvV8",
+    "platform": "youtube"
+   },
+   {
     "id": "shXTCE_oqSY",
     "title": "Mount Nyiragongo from space · ORBIT #051",
-    "views": 357,
+    "views": 402,
     "likes": 4,
     "comments": 0,
     "published": "2026-12-31",
@@ -6821,7 +6881,7 @@
    {
     "id": "WMoswb-VOzk",
     "title": "Erta Ale from space · ORBIT #050",
-    "views": 65,
+    "views": 66,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-30",
@@ -6831,7 +6891,7 @@
    {
     "id": "rU7oc2iThLw",
     "title": "Krakatoa from space · ORBIT #048",
-    "views": 1040,
+    "views": 1043,
     "likes": 5,
     "comments": 0,
     "published": "2026-12-27",
@@ -6841,7 +6901,7 @@
    {
     "id": "poK5Tcyxnho",
     "title": "Gosses Bluff impact structure from space · ORBIT #047",
-    "views": 957,
+    "views": 958,
     "likes": 8,
     "comments": 0,
     "published": "2026-12-25",
@@ -6871,7 +6931,7 @@
    {
     "id": "hcxM56yHfZE",
     "title": "Santa Claus, Indiana from space · ORBIT #043",
-    "views": 687,
+    "views": 688,
     "likes": 6,
     "comments": 3,
     "published": "2026-12-22",
@@ -6891,7 +6951,7 @@
    {
     "id": "DmHCqNm039E",
     "title": "Pituffik Space Base from space · ORBIT #040",
-    "views": 1037,
+    "views": 1044,
     "likes": 9,
     "comments": 0,
     "published": "2026-12-19",
@@ -6931,7 +6991,7 @@
    {
     "id": "3wljut6zu1g",
     "title": "Easter Island from space · ORBIT #035",
-    "views": 1112,
+    "views": 1117,
     "likes": 15,
     "comments": 0,
     "published": "2026-12-13",
@@ -6971,7 +7031,7 @@
    {
     "id": "a6x2jVD1eEg",
     "title": "Diego Garcia from space · ORBIT #031",
-    "views": 1117,
+    "views": 1118,
     "likes": 13,
     "comments": 0,
     "published": "2026-12-09",
@@ -7021,7 +7081,7 @@
    {
     "id": "eeL-Ihz0h6A",
     "title": "Mount Roraima from space · ORBIT #026",
-    "views": 1067,
+    "views": 1068,
     "likes": 12,
     "comments": 1,
     "published": "2026-12-04",
@@ -7081,7 +7141,7 @@
    {
     "id": "Mn8dJxKOBsI",
     "title": "Meteor Crater from space · ORBIT #020",
-    "views": 4385,
+    "views": 4387,
     "likes": 46,
     "comments": 1,
     "published": "2026-11-28",
@@ -7131,7 +7191,7 @@
    {
     "id": "PtmzSIXwhbI",
     "title": "Hashima Island from space · ORBIT #015",
-    "views": 1145,
+    "views": 1148,
     "likes": 16,
     "comments": 0,
     "published": "2026-11-23",
@@ -7141,7 +7201,7 @@
    {
     "id": "cI_gd3U1pis",
     "title": "Mir Mine from space · ORBIT #014",
-    "views": 1546,
+    "views": 1547,
     "likes": 17,
     "comments": 0,
     "published": "2026-11-22",
@@ -7151,7 +7211,7 @@
    {
     "id": "TfFnTz7kTHI",
     "title": "Palm Jumeirah from space · ORBIT #013",
-    "views": 1291,
+    "views": 1294,
     "likes": 4,
     "comments": 0,
     "published": "2026-11-21",
@@ -7201,7 +7261,7 @@
    {
     "id": "ZL5z5ujPlK0",
     "title": "Dallol from space · ORBIT #008",
-    "views": 1093,
+    "views": 1094,
     "likes": 26,
     "comments": 0,
     "published": "2026-11-11",
@@ -7279,9 +7339,19 @@
     "platform": "youtube"
    },
    {
+    "id": "17964077169322355",
+    "title": "This turquoise lake sits within a twenty kilometre wide cald",
+    "views": 115,
+    "likes": 0,
+    "comments": 0,
+    "published": "2027-01-01",
+    "link": "https://www.instagram.com/reel/DhpcAdETiRy/",
+    "platform": "instagram"
+   },
+   {
     "id": "18137920393689607",
     "title": "This volcano holds a lava lake two kilometres wide, burning ",
-    "views": 74,
+    "views": 95,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-31",
@@ -7291,7 +7361,7 @@
    {
     "id": "18032058278936551",
     "title": "This volcano has burned continuously since at least nineteen",
-    "views": 184,
+    "views": 185,
     "likes": 2,
     "comments": 0,
     "published": "2026-12-29",
@@ -7301,7 +7371,7 @@
    {
     "id": "18105548822430558",
     "title": "This volcano erupts carbonatitic lava. Ol Doinyo Lengai, Tan",
-    "views": 132,
+    "views": 133,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-28",
@@ -7311,7 +7381,7 @@
    {
     "id": "18188871013426632",
     "title": "Krakatoa almost destroyed itself in a single day in 1883. It",
-    "views": 131,
+    "views": 133,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-27",
@@ -7321,7 +7391,7 @@
    {
     "id": "18208043893376834",
     "title": "This five‑kilometre crater formed fourteen hundred million y",
-    "views": 264,
+    "views": 265,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-25",
@@ -7331,7 +7401,7 @@
    {
     "id": "18124202573605607",
     "title": "This lake stretches fifty five kilometers, its water feels a",
-    "views": 184,
+    "views": 185,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-24",
@@ -7341,7 +7411,7 @@
    {
     "id": "18418218454094390",
     "title": "Ships sail straight into the middle of this island. Deceptio",
-    "views": 1346,
+    "views": 1347,
     "likes": 3,
     "comments": 0,
     "published": "2026-12-23",
@@ -7351,7 +7421,7 @@
    {
     "id": "17916878337602391",
     "title": "This town has the world's only post office named Santa Claus",
-    "views": 128,
+    "views": 129,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-22",
@@ -7361,7 +7431,7 @@
    {
     "id": "18004415901046856",
     "title": "This city lies hundred twenty five miles south of the Arctic",
-    "views": 138,
+    "views": 139,
     "likes": 0,
     "comments": 0,
     "published": "2026-12-21",
