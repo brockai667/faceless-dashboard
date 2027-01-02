@@ -1,110 +1,5 @@
 [
   {
-    "date": "2026-07-02",
-    "factories": 11,
-    "yt_subs": 126,
-    "yt_views": 52389,
-    "tk_foll": 24,
-    "tk_views": 12714,
-    "tk_likes": 1051,
-    "ig_foll": 27,
-    "ig_views": 6711,
-    "ig_posts": 170,
-    "videos": 387,
-    "ig_videos": 105,
-    "ig_blocked": false,
-    "fac": {
-      "MindBlownDaily": {
-        "yf": 6,
-        "yv": 5,
-        "tf": 24,
-        "tv": 12714,
-        "if": 17,
-        "iv": 3542
-      },
-      "WealthMindset": {
-        "yf": 12,
-        "yv": 4205,
-        "tf": 0,
-        "tv": 0,
-        "if": 0,
-        "iv": 45
-      },
-      "UnexplainedDaily": {
-        "yf": 49,
-        "yv": 13399,
-        "tf": 0,
-        "tv": 0,
-        "if": 8,
-        "iv": 1157
-      },
-      "DisciplineDaily": {
-        "yf": 7,
-        "yv": 2962,
-        "tf": 0,
-        "tv": 0,
-        "if": 0,
-        "iv": 272
-      },
-      "VitalityDaily": {
-        "yf": 5,
-        "yv": 1706,
-        "tf": 0,
-        "tv": 0,
-        "if": 0,
-        "iv": 375
-      },
-      "HiddenEarth": {
-        "yf": 3,
-        "yv": 5878,
-        "tf": 0,
-        "tv": 0,
-        "if": 1,
-        "iv": 546
-      },
-      "NextByte": {
-        "yf": 1,
-        "yv": 11,
-        "tf": 0,
-        "tv": 0,
-        "if": 0,
-        "iv": 0
-      },
-      "ColdCaseDaily": {
-        "yf": 22,
-        "yv": 12213,
-        "tf": 0,
-        "tv": 0,
-        "if": 1,
-        "iv": 774
-      },
-      "Curio": {
-        "yf": 16,
-        "yv": 7514,
-        "tf": 0,
-        "tv": 0,
-        "if": 0,
-        "iv": 0
-      },
-      "Entropy": {
-        "yf": 5,
-        "yv": 4493,
-        "tf": 0,
-        "tv": 0,
-        "if": 0,
-        "iv": 0
-      },
-      "Lumora": {
-        "yf": 0,
-        "yv": 3,
-        "tf": 0,
-        "tv": 0,
-        "if": 0,
-        "iv": 0
-      }
-    }
-  },
-  {
     "date": "2026-07-03",
     "factories": 11,
     "yt_subs": 131,
@@ -23034,6 +22929,168 @@
       "Curio": {
         "yf": 155,
         "yv": 53913,
+        "tf": 0,
+        "tv": 0,
+        "if": 10,
+        "iv": 16253,
+        "tvr": 0,
+        "ivr": 16253,
+        "yok": true,
+        "tok": false,
+        "iok": true
+      },
+      "EyeHeist": {
+        "yf": 11,
+        "yv": 11997,
+        "tf": 0,
+        "tv": 0,
+        "if": 0,
+        "iv": 0,
+        "tvr": 0,
+        "ivr": 0,
+        "yok": true,
+        "tok": false,
+        "iok": true
+      },
+      "Money Glitch": {
+        "yf": 6,
+        "yv": 28,
+        "tf": 0,
+        "tv": 0,
+        "if": 0,
+        "iv": 0,
+        "tvr": 0,
+        "ivr": 0,
+        "yok": true,
+        "tok": false,
+        "iok": false
+      }
+    },
+    "v3": true
+  },
+  {
+    "date": "2027-01-02",
+    "factories": 11,
+    "yt_subs": 587,
+    "yt_views": 225358,
+    "yt_likes": 1529,
+    "tk_foll": 53,
+    "tk_views": 65512,
+    "tk_likes": 942,
+    "ig_foll": 53,
+    "ig_views": 112211,
+    "ig_posts": 309,
+    "videos": 836,
+    "ig_videos": 309,
+    "ig_blocked": false,
+    "fac": {
+      "MindBlownDaily": {
+        "yf": 80,
+        "yv": 47404,
+        "tf": 43,
+        "tv": 25864,
+        "if": 27,
+        "iv": 75916,
+        "tvr": 25864,
+        "ivr": 75916,
+        "yok": true,
+        "tok": true,
+        "iok": true
+      },
+      "WealthMindset": {
+        "yf": 31,
+        "yv": 997,
+        "tf": 2,
+        "tv": 4340,
+        "if": 3,
+        "iv": 660,
+        "tvr": 4340,
+        "ivr": 660,
+        "yok": true,
+        "tok": true,
+        "iok": true
+      },
+      "UnexplainedDaily": {
+        "yf": 139,
+        "yv": 2704,
+        "tf": 1,
+        "tv": 868,
+        "if": 11,
+        "iv": 0,
+        "tvr": 868,
+        "ivr": 4255,
+        "yok": true,
+        "tok": true,
+        "iok": false
+      },
+      "BrainHeist": {
+        "yf": 35,
+        "yv": 21712,
+        "tf": 6,
+        "tv": 22025,
+        "if": 6,
+        "iv": 7500,
+        "tvr": 22025,
+        "ivr": 7500,
+        "yok": true,
+        "tok": true,
+        "iok": true
+      },
+      "VitalityDaily": {
+        "yf": 22,
+        "yv": 32492,
+        "tf": 0,
+        "tv": 0,
+        "if": 7,
+        "iv": 0,
+        "tvr": 0,
+        "ivr": 3270,
+        "yok": true,
+        "tok": false,
+        "iok": false
+      },
+      "HiddenEarth": {
+        "yf": 17,
+        "yv": 41516,
+        "tf": 0,
+        "tv": 3,
+        "if": 5,
+        "iv": 0,
+        "tvr": 3,
+        "ivr": 8704,
+        "yok": true,
+        "tok": true,
+        "iok": false
+      },
+      "NextByte": {
+        "yf": 29,
+        "yv": 2659,
+        "tf": 0,
+        "tv": 0,
+        "if": 2,
+        "iv": 0,
+        "tvr": 0,
+        "ivr": 8660,
+        "yok": true,
+        "tok": false,
+        "iok": false
+      },
+      "ColdCaseDaily": {
+        "yf": 62,
+        "yv": 9926,
+        "tf": 1,
+        "tv": 12412,
+        "if": 7,
+        "iv": 11882,
+        "tvr": 12412,
+        "ivr": 11882,
+        "yok": true,
+        "tok": true,
+        "iok": true
+      },
+      "Curio": {
+        "yf": 155,
+        "yv": 53923,
         "tf": 0,
         "tv": 0,
         "if": 10,
